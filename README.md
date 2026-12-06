@@ -1,245 +1,370 @@
-# 🐞 AI-Based Software Bug Severity Predictor
+# AI-Based Software Bug Severity Predictor
 
-An NLP and Machine Learning application that predicts the severity of software bug reports using their short descriptions.
+An academic NLP and machine-learning project that predicts the severity
+of software bug reports from their short descriptions. The repository
+also contains an **experimental, read-only Windows Event Log diagnostic
+assistant** that combines the existing classifier with optional local AI
+explanations through Ollama.
 
-## 📌 Project Overview
+## Project overview
 
-The AI-Based Software Bug Severity Predictor analyzes a software bug description and classifies it into one of six severity categories.
+The project has two related components:
 
-The project uses Natural Language Processing (NLP), TF-IDF text vectorization, and a Balanced Linear Support Vector Machine (SVM).
+1.  **Bug severity prediction:** a TF-IDF and class-balanced Linear
+    Support Vector Machine (LinearSVC) model classifies short Bugzilla
+    descriptions into six severity labels.
+2.  **Windows diagnostics (experimental):** a Streamlit page and
+    supporting Python modules retrieve Windows Application error events,
+    show an experimental SVM classification, and optionally request a
+    diagnostic explanation from a locally running Ollama model.
 
-A Streamlit web application provides an interface for entering bug descriptions, viewing predictions, and examining the mathematical feature contributions behind the model's decision.
+The Windows assistant is an exploratory extension. The classifier was
+trained on Bugzilla short descriptions, not Windows Event Logs, so its
+Windows-event severity predictions are out-of-domain estimates and must
+not be treated as validated Windows fault-severity classifications.
 
-## 🎯 Objectives
+## Objectives
 
-- Automate the initial classification of software bug reports.
-- Apply NLP techniques to process bug descriptions.
-- Train and evaluate machine-learning classification models.
-- Address class imbalance using balanced class weights.
-- Provide an interactive web interface for predictions.
-- Display feature contributions to help users examine model decisions.
+-   Automate an initial severity estimate for software bug descriptions.
+-   Apply text preprocessing and TF-IDF feature extraction.
+-   Train and evaluate multi-class machine-learning models.
+-   Examine class imbalance and compare model configurations.
+-   Explain LinearSVC decision-score contributions in the prediction
+    interface.
+-   Explore read-only Windows Application error monitoring with optional
+    local AI assistance.
 
-## 🧠 Severity Categories
+## Severity categories
 
-The model predicts one of the following six categories:
+The classifier predicts one of the six labels present in the dataset:
 
-| Category | Description |
-|---|---|
-| Blocker | A potentially release-blocking issue |
-| Critical | A highly severe software issue |
-| Major | A significant functional issue |
-| Minor | A comparatively less severe issue |
-| Normal | A report classified as normal |
-| Trivial | A very low-severity issue |
+  Label      Dataset category description
+  ---------- ------------------------------------
+  Blocker    Potentially release-blocking issue
+  Critical   Highly severe software issue
+  Major      Significant functional issue
+  Minor      Comparatively less severe issue
+  Normal     Report labelled normal
+  Trivial    Very low-severity issue
 
-These labels follow the categories in the dataset.
+The definitions are descriptive summaries; the model learns from the
+dataset's existing labels.
 
-## 📊 Dataset
+## Dataset
 
-**Dataset:** Bugzilla Eclipse Bug Reports Dataset
+**Dataset:** Bugzilla Eclipse Bug Reports Dataset\
+**Source:** [Hugging Face -- Bugzilla Eclipse Bug Reports
+Dataset](https://huggingface.co/datasets/AliArshad/Bugzilla_Eclipse_Bug_Reports_Dataset)
 
-**Source:** [Hugging Face Dataset](https://huggingface.co/datasets/AliArshad/Bugzilla_Eclipse_Bug_Reports_Dataset)
+The recovered raw CSV contains 88,682 records and these columns:
 
-Dataset information:
+-   `Project`
+-   `Bug ID`
+-   `Severity Label`
+-   `Resolution Status`
+-   `Short Description`
 
-- Total records: 88,682
-- Features: Project, Bug ID, Severity Label, Resolution Status, Short Description
-- Prediction text: Short Description
-- Target variable: Severity Label
-- Number of severity classes: 6
+The prediction input is `Short Description`; the target is
+`Severity Label`. The processed dataset additionally contains
+`cleaned_description`, produced by the project's cleaning pipeline.
 
-The dataset contains short bug descriptions rather than complete bug reports. Therefore, the current model is designed to predict severity from short descriptions.
+The data audit found no duplicate `(Project, Bug ID)` composite keys in
+the recovered raw dataset. Identical short descriptions can nevertheless
+occur in different reports and can have different labels; these are
+conflicting annotations for identical text, not proof that the records
+themselves are corrupt.
 
-## ⚙️ Technologies Used
+## Machine-learning workflow
 
-- Python
-- Pandas
-- Scikit-learn
-- TF-IDF Vectorization
-- Linear Support Vector Machine (Linear SVM)
-- Joblib
-- Streamlit
+1.  Inspect and audit the raw dataset.
+2.  Clean descriptions by lowercasing, trimming, and collapsing repeated
+    whitespace.
+3.  Create training, validation, and test splits.
+4.  Convert text into TF-IDF features.
+5.  Train and compare candidate classifiers.
+6.  Evaluate class-wise performance and inspect confusion matrices.
+7.  Save the selected model and vectorizer.
+8.  Load the saved artifacts in the Streamlit application.
 
-## 🔄 Machine Learning Workflow
+### Reference model configuration
 
-1. Dataset collection
-2. Dataset inspection and analysis
-3. Text cleaning and preprocessing
-4. Stratified training, validation, and test splitting
-5. TF-IDF feature extraction
-6. Training Logistic Regression and Linear SVM models
-7. Comparing balanced and unweighted class configurations
-8. Hyperparameter tuning of Linear SVM
-9. Final model training and testing
-10. Saving the trained model and vectorizer
-11. Integrating the model into a Streamlit application
+The original saved model uses:
 
-### Final Model Configuration
+-   Algorithm: `LinearSVC`
+-   `C`: `0.1`
+-   Class weighting: `balanced`
+-   Maximum iterations: `5000`
+-   TF-IDF maximum features: `5000`
+-   N-gram range: `(1, 2)`
+-   `min_df`: `2`
+-   `max_df`: `0.95`
+-   `sublinear_tf`: `True`
 
-- Algorithm: Linear Support Vector Machine
-- Class weighting: Balanced
-- C parameter: 0.1
-- Maximum iterations: 5,000
-- TF-IDF maximum features: 5,000
-- N-gram range: (1, 2)
+The saved artifacts are:
 
-## 📈 Final Model Performance
+-   `models/final_svm_model.joblib`
+-   `models/final_tfidf_vectorizer.joblib`
 
-The selected model was evaluated on a held-out test dataset containing 13,303 bug reports.
+The exploratory group-aware tuning script selected `C=0.05` on
+validation macro F1, but its test macro F1 did not exceed the
+group-aware `C=0.1` reference. The original saved model artifacts remain
+the reference model; the exploratory tuning script does not overwrite
+them.
 
-| Evaluation Metric | Result |
-|---|---:|
-| Accuracy | 78.56% |
-| Macro F1 Score | 0.3787 |
-| Weighted F1 Score | 0.7813 |
+## Evaluation results
 
-### Class-wise F1 Scores
+### Original stratified split
 
-| Severity | F1 Score |
-|---|---:|
-| Blocker | 0.24 |
-| Critical | 0.69 |
-| Major | 0.17 |
-| Minor | 0.10 |
-| Normal | 0.88 |
-| Trivial | 0.20 |
+The original saved model's held-out test report contains 13,303 records:
 
-**Important:** The dataset is highly imbalanced. The model performs better on Normal and Critical reports than on several less frequent categories. Accuracy alone does not represent its performance across all severity classes.
+  Metric          Result
+  ------------- --------
+  Accuracy        78.56%
+  Macro F1        0.3787
+  Weighted F1     0.7813
 
-## ✨ Application Features
+Class-wise F1:
 
-- Enter a software bug description.
-- Predict one of six severity categories.
-- Display results in a color-coded prediction card.
-- Maintain the latest ten predictions during the current session.
-- Clear prediction history.
-- View model evaluation information.
-- Examine positive and negative feature contributions to the decision-score difference between the predicted class and runner-up.
+  Severity       F1
+  ---------- ------
+  Blocker      0.24
+  Critical     0.69
+  Major        0.17
+  Minor        0.10
+  Normal       0.88
+  Trivial      0.20
 
-The feature contributions are mathematical explanations of the Linear SVM decision scores. They are not prediction probabilities or proof of causation.
+### Group-aware evaluation
 
-## 💻 Project Structure
+A separate exploratory evaluation grouped identical cleaned descriptions
+so that the same cleaned description did not appear across training,
+validation, and test partitions. It verified zero group overlap between
+the three partitions.
 
-```text
+  Metric          Group-aware result
+  ------------- --------------------
+  Accuracy                    79.41%
+  Macro F1                    0.3855
+  Weighted F1                 0.7876
+
+Class-wise F1:
+
+  Severity       F1
+  ---------- ------
+  Blocker      0.26
+  Critical     0.69
+  Major        0.17
+  Minor        0.11
+  Normal       0.89
+  Trivial      0.20
+
+These two evaluations use different test partitions. Their scores should
+not be interpreted as evidence that one split strategy improved model
+performance.
+
+The dataset is highly imbalanced, with `normal` forming the majority
+class. The model performs substantially better on `normal` and
+`critical` than on several less frequent classes. Accuracy alone
+therefore does not describe performance across all severity categories.
+
+## Streamlit application
+
+The repository contains the original application and an upgraded
+application candidate:
+
+-   `app/app.py` --- original Streamlit application.
+-   `app/app_upgraded.py` --- earlier upgraded version.
+-   `app/app_upgraded_fixed.py` --- updated candidate with the
+    confusion-matrix display fix and hidden dataframe index for the
+    C-value comparison table.
+-   `app/app_backup.py` and `app/app_upgraded_backup.py` --- local
+    backups; these are not required to run the application.
+
+The upgraded candidate has been launched and visually checked locally.
+To run it:
+
+``` powershell
+python -m pip install -r requirements.txt
+python -m streamlit run app/app_upgraded_fixed.py --server.port 8503
+```
+
+Then open `http://localhost:8503` in a browser.
+
+The interface includes Dashboard, Bug Severity Predictor, Windows
+Diagnostics, Model Analytics, and About & Limitations sections. The
+prediction interface displays the predicted class and feature
+contributions. These contributions explain differences in model decision
+scores; they are not probabilities or proof of causation.
+
+## Experimental Windows diagnostic assistant
+
+Supporting modules include:
+
+-   `src/windows_event_analyzer.py` --- reads Windows Application error
+    events using PowerShell `Get-WinEvent`.
+-   `src/windows_monitor.py` --- polls for newly observed Application
+    error events.
+-   `src/severity_predictor.py` --- applies the saved text classifier to
+    an event-derived description.
+-   `src/diagnostic_report.py` --- provides rule-based guidance for
+    supported event patterns.
+-   `src/local_ai_diagnosis.py` --- optionally requests a diagnostic
+    explanation from a local Ollama model.
+
+### Optional local AI setup
+
+The local AI integration was tested with Ollama and `llama3.2:3b`.
+
+1.  Install Ollama for Windows.
+2.  Download the model:
+
+``` powershell
+ollama pull llama3.2:3b
+```
+
+3.  Start Ollama and verify the model is available.
+4.  Use the Windows Diagnostics section of the upgraded Streamlit
+    application to request an optional local explanation.
+
+The monitor can also be started from the project root:
+
+``` powershell
+python -m src.windows_monitor
+```
+
+The assistant is designed to read event information and provide
+explanations. It does not automatically repair Windows, edit the
+registry, or execute suggested fixes. AI-generated causes and
+recommendations are hypotheses that require independent verification.
+
+### Windows assistant test status
+
+The event-processing pipeline was exercised with a simulated event, and
+the SVM-plus-local-Ollama integration was exercised with event data. A
+naturally occurring new Windows error was **not conclusively observed
+end-to-end during the live monitoring check**. Do not describe live
+detection of a naturally occurring event as fully verified.
+
+## Repository structure
+
+The project includes the following key paths (additional audit and
+experiment scripts may also be present):
+
+``` text
 AI_Bug_Severity_Predictor/
-│
 ├── .streamlit/
-│   └── config.toml
-│
 ├── app/
-│   └── app.py
-│
+│   ├── app.py
+│   ├── app_upgraded.py
+│   ├── app_upgraded_fixed.py
+│   └── local backup files
 ├── data/
 │   ├── raw/
 │   │   └── bugzilla_reports.csv
-│   │
 │   └── processed/
 │       ├── cleaned_bug_reports.csv
 │       ├── final_train.csv
 │       ├── validation.csv
 │       └── final_test.csv
-│
 ├── models/
 │   ├── final_svm_model.joblib
 │   └── final_tfidf_vectorizer.joblib
-│
 ├── results/
-│   ├── final_confusion_matrix.csv
-│   └── final_classification_report.txt
-│
 ├── src/
-│   ├── create_final_split.py
-│   ├── compare_validation_models.py
-│   ├── tune_svm.py
-│   └── evaluate_final_model.py
-│
+│   ├── severity_predictor.py
+│   ├── windows_event_analyzer.py
+│   ├── windows_monitor.py
+│   ├── diagnostic_report.py
+│   └── local_ai_diagnosis.py
 ├── requirements.txt
 └── README.md
 ```
 
-Additional analysis and preprocessing scripts may also be present in the `src` and project root directories.
-
-## 🚀 Installation and Setup
+## Installation and setup
 
 ### 1. Clone the repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+``` powershell
+git clone https://github.com/ravi2003yadav/AI_Bug_Severity_Predictor.git
+cd AI_Bug_Severity_Predictor
 ```
 
-Replace the placeholder with your actual GitHub repository URL.
+### 2. Create and activate a virtual environment (recommended)
 
-### 2. Open the project directory
-
-```bash
-cd AI_Bug_Severity_Predictor
+``` powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
 ```
 
 ### 3. Install dependencies
 
-Make sure Python is installed, then run:
-
-```bash
+``` powershell
 python -m pip install -r requirements.txt
 ```
 
-### 4. Run the application
+### 4. Run the upgraded application candidate
 
-```bash
-python -m streamlit run app/app.py
+``` powershell
+python -m streamlit run app/app_upgraded_fixed.py --server.port 8503
 ```
 
-### 5. Open the application
+The terminal displays the local application URL.
 
-Open the local URL displayed in the terminal, usually:
+## Dependencies
 
-```text
-http://localhost:8501
-```
+The project's pinned requirements are:
 
-## 📦 Dependencies
-
-The project uses these pinned package versions:
-
-```text
+``` text
 streamlit==1.67.0
 scikit-learn==1.9.1
 pandas==3.1.1
 joblib==1.6.0
 ```
 
-The saved model and vectorizer were created using the specified scikit-learn version. Use a compatible environment when loading these serialized objects.
+The serialized model and vectorizer are Python/scikit-learn artifacts.
+Use a compatible environment when loading them.
 
-## ⚠️ Limitations
+## Limitations
 
-- The model uses short bug descriptions, not complete bug reports.
-- The dataset contains a substantial imbalance between severity classes.
-- Performance on Major, Minor, Blocker, and Trivial categories is limited.
-- Predictions are estimates and should be reviewed by software developers.
-- The application does not replace manual software testing or developer judgment.
-- The model's feature contributions describe its decision scores, not causal explanations.
+-   The classifier uses short descriptions, not complete bug reports.
+-   The severity labels are imbalanced.
+-   Performance on `major`, `minor`, `blocker`, and `trivial` is
+    limited.
+-   LinearSVC decision scores are not calibrated probabilities.
+-   Feature contributions describe the model's scoring behavior; they do
+    not establish causation.
+-   Windows Event Log descriptions are outside the classifier's training
+    domain. Their SVM labels are experimental and not validated Windows
+    severity assessments.
+-   Local AI output may be incorrect or incomplete. Verify suggestions
+    before taking action.
+-   The Windows assistant is read-only by design and does not
+    automatically apply repairs.
+-   Live detection of a naturally occurring new Windows event has not
+    been conclusively verified end-to-end.
 
-## 🔮 Future Improvements
+## Future work
 
-- Improve classification performance for underrepresented severity categories.
-- Investigate additional text preprocessing techniques.
-- Experiment with further machine-learning models.
-- Explore additional bug-report features.
-- Improve the application's reporting and visualization capabilities.
-- Deploy the application online.
+-   Improve minority-class performance using additional data and
+    carefully designed evaluation.
+-   Explore richer bug-report features beyond short descriptions.
+-   Evaluate on an independent dataset.
+-   Calibrate or otherwise improve interpretation of model scores if
+    probability estimates are required.
+-   Validate Windows diagnostics on a dedicated, appropriately labelled
+    Windows-event dataset.
+-   Improve diagnostic grounding and evaluate local AI output against
+    verified cases.
 
-## 👨‍💻 Project Information
+## Project information
 
-**Project Title:** AI-Based Software Bug Severity Predictor
+-   **Project title:** AI-Based Software Bug Severity Predictor
+-   **Domain:** Artificial Intelligence and Machine Learning
+-   **Primary model:** Balanced Linear Support Vector Machine
+-   **Web framework:** Streamlit
+-   **Windows assistant:** Experimental, read-only extension
+-   **Local AI model tested:** Ollama `llama3.2:3b`
 
-**Domain:** Artificial Intelligence and Machine Learning
-
-**Application Framework:** Streamlit
-
-**Model:** Balanced Linear SVM
-
-**Version:** 1.0
-
----
+------------------------------------------------------------------------
 
 *Developed as an academic machine-learning project.*

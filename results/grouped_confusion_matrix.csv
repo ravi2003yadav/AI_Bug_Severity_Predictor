@@ -1,0 +1,7 @@
+,blocker,critical,major,minor,normal,trivial
+blocker,48,8,14,0,45,0
+critical,22,616,20,3,203,2
+major,17,31,93,14,496,3
+minor,6,5,17,41,377,41
+normal,156,261,315,180,9678,262
+trivial,1,0,2,16,216,67

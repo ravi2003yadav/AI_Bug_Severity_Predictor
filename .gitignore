@@ -24,3 +24,7 @@ Thumbs.db
 *.log
 # Old experimental models
 models/*.pkl
+# Local backups
+README_backup.md
+app/*backup.py
+app/app_upgraded.py

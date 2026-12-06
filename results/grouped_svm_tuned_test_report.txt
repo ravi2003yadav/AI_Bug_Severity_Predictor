@@ -1,0 +1,17 @@
+Selected C: 0.05
+Test Accuracy: 0.8120
+Test Macro F1: 0.3846
+Test Weighted F1: 0.7943
+
+              precision    recall  f1-score   support
+
+     blocker       0.23      0.42      0.29       115
+    critical       0.68      0.71      0.69       866
+       major       0.22      0.10      0.14       654
+       minor       0.18      0.06      0.09       487
+      normal       0.87      0.92      0.90     10852
+     trivial       0.20      0.20      0.20       302
+
+    accuracy                           0.81     13276
+   macro avg       0.40      0.40      0.38     13276
+weighted avg       0.78      0.81      0.79     13276

@@ -1,0 +1,5 @@
+Group,Reports,Average Words,Median Words,Average Characters,Median Characters
+Major - Correct,93,8.99,8.0,65.8,57.0
+Major - Predicted Normal,496,9.26,8.0,63.58,60.0
+Minor - Correct,41,8.73,8.0,68.15,67.0
+Minor - Predicted Normal,377,8.75,8.0,61.44,61.0

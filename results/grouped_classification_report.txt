@@ -1,0 +1,18 @@
+GROUP-AWARE EVALUATION
+
+Accuracy: 0.7941
+Macro F1: 0.3855
+Weighted F1: 0.7876
+
+              precision    recall  f1-score   support
+
+     blocker       0.19      0.42      0.26       115
+    critical       0.67      0.71      0.69       866
+       major       0.20      0.14      0.17       654
+       minor       0.16      0.08      0.11       487
+      normal       0.88      0.89      0.89     10852
+     trivial       0.18      0.22      0.20       302
+
+    accuracy                           0.79     13276
+   macro avg       0.38      0.41      0.39     13276
+weighted avg       0.78      0.79      0.79     13276
