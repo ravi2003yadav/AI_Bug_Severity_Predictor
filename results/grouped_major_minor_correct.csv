@@ -1,0 +1,135 @@
+﻿Actual Severity,Predicted Severity,Original Description,Cleaned Description
+major,major,"When trying to impersonate someone, the UI displays the password field when using the ENV method (with user_info_class=""Env,CGI"")","when trying to impersonate someone, the ui displays the password field when using the env method (with user_info_class=""env,cgi"")"
+major,major,"'changer' in editproducts.cgi must be a user login, not a user ID","'changer' in editproducts.cgi must be a user login, not a user id"
+major,major,$silent does not work properly in checksetup.pl anymore,$silent does not work properly in checksetup.pl anymore
+major,major,Charts are broken using mod_perl,charts are broken using mod_perl
+minor,minor,editkeywords.cgi does not HTMLify descriptions,editkeywords.cgi does not htmlify descriptions
+minor,minor,"Argument """" isn't numeric in numeric gt (>) at data/template/template/en/default/global/user-error.html.tmpl line 1526","argument """" isn't numeric in numeric gt (>) at data/template/template/en/default/global/user-error.html.tmpl line 1526"
+minor,minor,email_in.pl modifies bug permissions without user entering fields,email_in.pl modifies bug permissions without user entering fields
+major,major,Problem to define path caused by Bugzilla::Config (with fix :),problem to define path caused by bugzilla::config (with fix :)
+minor,minor,globbal/user-error uses p as br,globbal/user-error uses p as br
+minor,minor,Title of product_name_already_in_use is inconsistent with its description,title of product_name_already_in_use is inconsistent with its description
+major,major,Attachments mis-served as utf-8,attachments mis-served as utf-8
+major,major,"Indexer runs, even when indexing is set to ""No Indexing""","indexer runs, even when indexing is set to ""no indexing"""
+major,major,Open Type causes NullPointerException,open type causes nullpointerexception
+minor,minor,[Editor] double-click to select the first word of a file does not work,[editor] double-click to select the first word of a file does not work
+major,major,Silly bug in BuildEntryStorage.java,silly bug in buildentrystorage.java
+minor,minor,DVT33:TCT754: DVT33: PL: Invalid cdt_debug_run01.png image,dvt33:tct754: dvt33: pl: invalid cdt_debug_run01.png image
+major,major,The MBS new project wizard allows finishing without asking custom pages first,the mbs new project wizard allows finishing without asking custom pages first
+major,major,Template type resolution problem affecting std::vector,template type resolution problem affecting std::vector
+major,major,Template type resolution problem affecting std::map,template type resolution problem affecting std::map
+minor,minor,"TVT34:TCT687: PLK: ""compiler version"" dropdown items not externalized","tvt34:tct687: plk: ""compiler version"" dropdown items not externalized"
+minor,minor,"TVT34:TCT672: PLK: truncation in ""Explore Macro Expansion"" view","tvt34:tct672: plk: truncation in ""explore macro expansion"" view"
+major,major,Bug with macro auto ident,bug with macro auto ident
+minor,minor,"nsSecretDecoderRing::SetWindow should be NS_IMETHODIMP, not nsresult","nssecretdecoderring::setwindow should be ns_imethodimp, not nsresult"
+minor,minor,new Function() does not omit useless statements like normal JS parsing does,new function() does not omit useless statements like normal js parsing does
+major,major,Yahoo Mail: Send does not work,yahoo mail: send does not work
+major,major,Bug 353160 Appears to still be broken 2.0.0.1,bug 353160 appears to still be broken 2.0.0.1
+major,major,Context menus open in wrong place on mail addresses in tbird/seamonkey,context menus open in wrong place on mail addresses in tbird/seamonkey
+major,major,major characters width issues on Mac OS X 10.5 beta,major characters width issues on mac os x 10.5 beta
+major,major,Clipboard is emptied on application exit,clipboard is emptied on application exit
+major,major,Cannot save images with SeaMonkey any more,cannot save images with seamonkey any more
+minor,minor,nsHostResolver::ResolveHost leaks a PRNetAddr whenever an IP address literal is parsed again,nshostresolver::resolvehost leaks a prnetaddr whenever an ip address literal is parsed again
+major,major,Type 1 and other fonts incorrectly displayed,type 1 and other fonts incorrectly displayed
+major,major,"AIX Compilation error for trunk build source nsCOMPtr.h : The base class ""nsISelection"" is declared but not defined.","aix compilation error for trunk build source nscomptr.h : the base class ""nsiselection"" is declared but not defined."
+major,major,"Event ""DOMFrameContentLoaded"" don't fired at all","event ""domframecontentloaded"" don't fired at all"
+minor,minor,"""nsFind.cpp(961) : warning C4309: 'initializing' : truncation of constant value""","""nsfind.cpp(961) : warning c4309: 'initializing' : truncation of constant value"""
+major,major,Local xml file does not load anymore with JavaScript in FF 3 beta 5 (No problems with FF 2),local xml file does not load anymore with javascript in ff 3 beta 5 (no problems with ff 2)
+major,major,Javascript postback not working in Codeplex,javascript postback not working in codeplex
+major,major,After running for a while gfxFontconfigUtils::IsExistingFamily doesn't find any more fonts,after running for a while gfxfontconfigutils::isexistingfamily doesn't find any more fonts
+major,major,imgIContainer.idl changed without changing uuid,imgicontainer.idl changed without changing uuid
+major,major,"AIX Compilation error for 3.6a1pre source xpcom/io/nsWildCard.cpp"", line 215.28: 1540-0274 (S) The name lookup for ""_shexp_match"" did not find a declaration","aix compilation error for 3.6a1pre source xpcom/io/nswildcard.cpp"", line 215.28: 1540-0274 (s) the name lookup for ""_shexp_match"" did not find a declaration"
+minor,minor,nsMathMLElement::MapMathMLAttributesInto comparison between signed and unsigned,nsmathmlelement::mapmathmlattributesinto comparison between signed and unsigned
+major,major,OS/2 linking problem after mDeferredPositioner removal,os/2 linking problem after mdeferredpositioner removal
+major,major,"AIX Compilation error for 3.7a1pre source ""/home/firefox/mozilla-central/js/src/jsvector.h"", line 427.5: 1540-0130 (S) ""AP"" is not declared","aix compilation error for 3.7a1pre source ""/home/firefox/mozilla-central/js/src/jsvector.h"", line 427.5: 1540-0130 (s) ""ap"" is not declared"
+major,major,AIX linker error for 3.6a1pre source mozilla/layout/build : Undefined symbol: .alloca,aix linker error for 3.6a1pre source mozilla/layout/build : undefined symbol: .alloca
+minor,minor,Replace PR_MIN/PR_MAX with NS_MIN/NS_MAX in /view/,replace pr_min/pr_max with ns_min/ns_max in /view/
+minor,minor,Replace PR_MIN/PR_MAX with NS_MIN/NS_MAX in /editor,replace pr_min/pr_max with ns_min/ns_max in /editor
+minor,minor,Replace PR_MIN/PR_MAX with NS_MIN/NS_MAX in /embedding/,replace pr_min/pr_max with ns_min/ns_max in /embedding/
+minor,minor,comparison between signed and unsigned integer expressions in nsCSSFrameConstructor::ContentRangeInserted,comparison between signed and unsigned integer expressions in nscssframeconstructor::contentrangeinserted
+minor,minor,comparison between signed and unsigned integer expressions in mozSpellChecker::InitSpellCheckDictionaryMap,comparison between signed and unsigned integer expressions in mozspellchecker::initspellcheckdictionarymap
+minor,minor,warning: comparison between signed and unsigned integer expressions in nsGfxScrollFrameInner::ScrollToImpl,warning: comparison between signed and unsigned integer expressions in nsgfxscrollframeinner::scrolltoimpl
+major,major,form.submit() broken in latest Minefield,form.submit() broken in latest minefield
+minor,minor,GetProxyObjectClass leaks bytes from js_DecompileValueGenerator,getproxyobjectclass leaks bytes from js_decompilevaluegenerator
+major,major,[OS/2]  Fix registration follow-up to bug568691,[os/2] fix registration follow-up to bug568691
+major,major,SSL pages don't work when using a NTML proxy,ssl pages don't work when using a ntml proxy
+major,major,Gmail.com fails to load email messages after JM merge,gmail.com fails to load email messages after jm merge
+major,major,JaegerMonkey causes Unresponsive Script,jaegermonkey causes unresponsive script
+major,major,Opening panorama causes unresponsive GUI,opening panorama causes unresponsive gui
+major,major,Bug 628885 breaks non-libxul builds with an undefined reference error for CrashReporter::AppendAppNotesToCrashReport(nsACString_internal const&),bug 628885 breaks non-libxul builds with an undefined reference error for crashreporter::appendappnotestocrashreport(nsacstring_internal const&)
+major,major,[SeaMonkey 2.1] mochitest-a11y: test_tabbrowser.xul fails,[seamonkey 2.1] mochitest-a11y: test_tabbrowser.xul fails
+major,major,[OS/2] build break in nsObjectFrame after checkin for bug 266236,[os/2] build break in nsobjectframe after checkin for bug 266236
+minor,minor,Replace PR_MIN/PR_MAX with NS_MIN/NS_MAX in /intl,replace pr_min/pr_max with ns_min/ns_max in /intl
+major,major,"IM: Assertion failure: backing.firstCopy == stackPosition_, at ion/MIRGraph.cpp:362","im: assertion failure: backing.firstcopy == stackposition_, at ion/mirgraph.cpp:362"
+major,major,Tab overflow is no longer working - overflow arrow appears - tabs won't slide left,tab overflow is no longer working - overflow arrow appears - tabs won't slide left
+minor,minor,Remove 3 deprecated PR_MIN/PR_MAX uses from nsSHistory.cpp,remove 3 deprecated pr_min/pr_max uses from nsshistory.cpp
+minor,minor,Placement of letters is inconsistent with SVG transform (rounding?),placement of letters is inconsistent with svg transform (rounding?)
+major,major,"IonMonkey: Assertion failure: ins->num()->type() == MIRType_Double, at ion/Lowering.cpp:486","ionmonkey: assertion failure: ins->num()->type() == mirtype_double, at ion/lowering.cpp:486"
+major,major,Parser bug enables breaking quoted attributes without quotes (XSS),parser bug enables breaking quoted attributes without quotes (xss)
+major,major,IonMonkey: Crash [@ js::ion::MachineState::readReg],ionmonkey: crash [@ js::ion::machinestate::readreg]
+major,major,"IonMonkey: Assertion failure: isArgument(), at ion/LIR-inl.h:73","ionmonkey: assertion failure: isargument(), at ion/lir-inl.h:73"
+major,major,"IonMonkey: Assertion failure: ins->lhs()->type() == MIRType_Int32, at ion/Lowering.cpp:659","ionmonkey: assertion failure: ins->lhs()->type() == mirtype_int32, at ion/lowering.cpp:659"
+major,major,"IonMonkey: Assertion failure: addr % Cell::CellSize == 0, at ../../gc/Heap.h:832","ionmonkey: assertion failure: addr % cell::cellsize == 0, at ../../gc/heap.h:832"
+major,major,"IonMonkey: Assertion failure: !comp->rt->gcRunning, at ../jsgcinlines.h:333","ionmonkey: assertion failure: !comp->rt->gcrunning, at ../jsgcinlines.h:333"
+major,major,"IonMonkey: Assertion failure: !isOwn, at ion/IonBuilder.cpp:4997","ionmonkey: assertion failure: !isown, at ion/ionbuilder.cpp:4997"
+minor,minor,nsLayoutUtils::FontSizeInflationEnabled can return nsresult instead of bool,nslayoututils::fontsizeinflationenabled can return nsresult instead of bool
+major,major,Cocoa widget Firefox does not build,cocoa widget firefox does not build
+major,major,Autocomplete dropdown arrow no longer appears,autocomplete dropdown arrow no longer appears
+major,major,"After crashed, all bookmarks in Bookmarks Toolbar items disappeared","after crashed, all bookmarks in bookmarks toolbar items disappeared"
+major,major,Mac version of firefox selects fonts from opentype families differently from firefox windows,mac version of firefox selects fonts from opentype families differently from firefox windows
+major,major,Moving the mouse within firefox window causes 100% CPU usage.,moving the mouse within firefox window causes 100% cpu usage.
+major,major,"Broken OpenRequest() method in object ""nsIXMLHttpRequest"" with latest SDK","broken openrequest() method in object ""nsixmlhttprequest"" with latest sdk"
+minor,minor,"Focus ring is cut off for XUL dropdown in ""Clear Recent History..."" dialog","focus ring is cut off for xul dropdown in ""clear recent history..."" dialog"
+major,major,delay (>4s) on presenting any menu,delay (>4s) on presenting any menu
+minor,minor,Single tab focus ring should have some margin-right,single tab focus ring should have some margin-right
+major,major,"AIX Compilation error for 3.6a1pre source mozilla/accessible/src/atk/nsAccessNodeWrap.cpp : ""../../../dist/include/nsISupportsUtils.h"", line 202.56: 1540-0062 (S) The incomplete class ""nsAccessNode"" must not be used as a qualifier","aix compilation error for 3.6a1pre source mozilla/accessible/src/atk/nsaccessnodewrap.cpp : ""../../../dist/include/nsisupportsutils.h"", line 202.56: 1540-0062 (s) the incomplete class ""nsaccessnode"" must not be used as a qualifier"
+major,major,"Autoconfiguration with mozilla.cfg no longer works on trunk, gives: ""Failed to read the configuration file. Please contact your system administrator.""","autoconfiguration with mozilla.cfg no longer works on trunk, gives: ""failed to read the configuration file. please contact your system administrator."""
+major,major,Feedback tool doesn't work when Minefield and Firefox Beta are installed,feedback tool doesn't work when minefield and firefox beta are installed
+minor,minor,"""Name this tab group"" textbox shrinks when focused","""name this tab group"" textbox shrinks when focused"
+major,major,"""Migration to a clean Firefox profile"" feature doesn't suggest browser history migration","""migration to a clean firefox profile"" feature doesn't suggest browser history migration"
+minor,minor,Javadoc view  unnecessarily reloads doc if input has not changed,javadoc view unnecessarily reloads doc if input has not changed
+minor,minor,Invalid error message encountered when renaming file,invalid error message encountered when renaming file
+major,major,"Memory leak caused by new Search > ""Occurrences in File"" sub menu","memory leak caused by new search > ""occurrences in file"" sub menu"
+minor,minor,[ccp] 'Copy' enabled with empty selection in classfile editor,[ccp] 'copy' enabled with empty selection in classfile editor
+major,major,Refactoring script feature broken as soon as I enter non-UTF-8 char,refactoring script feature broken as soon as i enter non-utf-8 char
+major,major,JarFileExportOperation does not export class-files anymore,jarfileexportoperation does not export class-files anymore
+minor,minor,Project Setup Fixes dialog does not use dialog font and does not rewrap,project setup fixes dialog does not use dialog font and does not rewrap
+minor,minor,Inappropriate completion proposals for javadoc at compilation unit level,inappropriate completion proposals for javadoc at compilation unit level
+minor,minor,TVT35:TCT286: JPN: missing mnemonic key in Build Path context menu,tvt35:tct286: jpn: missing mnemonic key in build path context menu
+major,major,Breakpoints totally hosed due to: Unable to create view ID org.eclipse.debug.ui.BreakpointView: Illegal/unsupported escape sequence near index 6Build\CheckPropertiesFiles,breakpoints totally hosed due to: unable to create view id org.eclipse.debug.ui.breakpointview: illegal/unsupported escape sequence near index 6build\checkpropertiesfiles
+minor,minor,No line break after <br> if followed by {@link when formatting java source file,no line break after <br> if followed by {@link when formatting java source file
+minor,minor,FIlter menu mnuemonic should be letters not numbers,filter menu mnuemonic should be letters not numbers
+major,major,infinite loop in ParameterizedCommand.expandParameters(...),infinite loop in parameterizedcommand.expandparameters(...)
+minor,minor,Duplicate mnemonic in Breakpoint import,duplicate mnemonic in breakpoint import
+minor,minor,[CheatSheet] Error message for circular dependency in composite cheat sheet could be improved,[cheatsheet] error message for circular dependency in composite cheat sheet could be improved
+major,major,DVT3.2:TCT1065: Items in english in Welcome panels,dvt3.2:tct1065: items in english in welcome panels
+major,major,"Asian languages (zh, ja) - not index  or corrupted in online help search results","asian languages (zh, ja) - not index or corrupted in online help search results"
+major,major,FormColors broken in 3.3 M5,formcolors broken in 3.3 m5
+major,major,Triple-Click broken if drag source installed on StyledText,triple-click broken if drag source installed on styledtext
+major,major,Virtual TreeViewer with columns: First and last row have wrong labels,virtual treeviewer with columns: first and last row have wrong labels
+major,major,Can no longer open new perspective,can no longer open new perspective
+major,major,Breadcrumbs broken when infocenter deployed in JBoss 4.0.5 with a modified context root,breadcrumbs broken when infocenter deployed in jboss 4.0.5 with a modified context root
+major,major,Cannot get focus out of browser widget any more,cannot get focus out of browser widget any more
+major,major,Editors leaked when creating patch,editors leaked when creating patch
+minor,minor,'Export...' and 'Exit' menu items under the 'File' menu share the same mnemonic,'export...' and 'exit' menu items under the 'file' menu share the same mnemonic
+major,major,[Browser] Delete key is eaten in Internal Web Browser,[browser] delete key is eaten in internal web browser
+major,major,[JFace] SWT Exception creates endless cycle,[jface] swt exception creates endless cycle
+major,major,Ctrl+S no longer working in Java compare,ctrl+s no longer working in java compare
+major,major,SWT - DateTime component is broken on MAC cocoa 64 bits.,swt - datetime component is broken on mac cocoa 64 bits.
+major,major,Search for extended characters returns no results in infocenter,search for extended characters returns no results in infocenter
+major,major,OwnerDrawLabelProvider Causes NullPointerException on TableColumn.dispose(),ownerdrawlabelprovider causes nullpointerexception on tablecolumn.dispose()
+minor,minor,[Doc] Bad link in Ant Editor hel[p page,[doc] bad link in ant editor hel[p page
+major,major,Windows 7: small indeterminate ProgressBar looks broken,windows 7: small indeterminate progressbar looks broken
+major,major,[CommonNavigator] Java Resources node missing its label in Project Explorer,[commonnavigator] java resources node missing its label in project explorer
+major,major,Display.getAppMenuBar() removes all existing menus,display.getappmenubar() removes all existing menus
+major,major,"[Help] Fix for 3.6.2 On WinXP bookmarks added from help view get name ""N/A""","[help] fix for 3.6.2 on winxp bookmarks added from help view get name ""n/a"""
+major,major,[Webapp][Security] Fix for Eclipse 3.6.2 Eclipse Help Server XSS,[webapp][security] fix for eclipse 3.6.2 eclipse help server xss
+major,major,[Markers] Can't toggle item limits in Problems view any more without losing limit,[markers] can't toggle item limits in problems view any more without losing limit
+major,major,Disconnections on some emails with attachments,disconnections on some emails with attachments
+major,major,File > Quit hangs tb if expunge inbox on exit is set,file > quit hangs tb if expunge inbox on exit is set
+major,major,Deleting Attachments on IMAP server stopped working,deleting attachments on imap server stopped working
+major,major,archive folder picker broken in identity manager,archive folder picker broken in identity manager
+major,major,New account autoconfiguration wizard does not obey signon.rememberSignons,new account autoconfiguration wizard does not obey signon.remembersignons
+major,major,Account wizard no longer looks at MX entries,account wizard no longer looks at mx entries
+major,major,Special characters (UTF-8) are displayed incorrect,special characters (utf-8) are displayed incorrect
+minor,minor,large icon versions in qute/mail/messageHeader.css not used and should be removed,large icon versions in qute/mail/messageheader.css not used and should be removed

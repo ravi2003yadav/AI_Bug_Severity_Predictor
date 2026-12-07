@@ -1,0 +1,874 @@
+﻿Actual Severity,Predicted Severity,Original Description,Cleaned Description
+minor,normal,Fix spelling: 'visitng' -> 'visiting',fix spelling: 'visitng' -> 'visiting'
+major,normal,Template-Toolkit 2.15 moved Template::Plugin::GD into a separate package,template-toolkit 2.15 moved template::plugin::gd into a separate package
+minor,normal,Warnings in the web server error log when no URL is given on bug creation,warnings in the web server error log when no url is given on bug creation
+major,normal,"Missing ""--do_not_change--"" option for custom select fields when changing several bugs at once","missing ""--do_not_change--"" option for custom select fields when changing several bugs at once"
+minor,normal,WebService functions version and timezone should follow bugzilla standard,webservice functions version and timezone should follow bugzilla standard
+major,normal,"Can't locate object method ""type_name"" via package ""Bugzilla::Field"" when listing custom fields","can't locate object method ""type_name"" via package ""bugzilla::field"" when listing custom fields"
+major,normal,No obvious way to log in to view/change a bug when you're not logged in.,no obvious way to log in to view/change a bug when you're not logged in.
+minor,normal,Better date format in user account creation and email address change,better date format in user account creation and email address change
+minor,normal,custom field creating page produces invalid html,custom field creating page produces invalid html
+minor,normal,Invalid ID for some <input> fields in global/userselect.html.tmpl,invalid id for some <input> fields in global/userselect.html.tmpl
+minor,normal,bug/summarize-time uses p as br,bug/summarize-time uses p as br
+minor,normal,process_bug.cgi should only validate longdesclength on mid-air collision,process_bug.cgi should only validate longdesclength on mid-air collision
+minor,normal,Incorrect charset specification in bug list when server push is in use,incorrect charset specification in bug list when server push is in use
+minor,normal,filetemp.patch and dbschema.mysql should be removed from the docs directory,filetemp.patch and dbschema.mysql should be removed from the docs directory
+major,normal,contrib/merge-users.pl doesn't merge all required fields,contrib/merge-users.pl doesn't merge all required fields
+major,normal,Link / URL autodetection chokes in international symbols,link / url autodetection chokes in international symbols
+minor,normal,There is twice the same paragraph bz_canusewhines in using.xml,there is twice the same paragraph bz_canusewhines in using.xml
+minor,normal,Remove trailing whitespaces from bugmail,remove trailing whitespaces from bugmail
+major,normal,No bugmail is sent if no comment is added on bug creation,no bugmail is sent if no comment is added on bug creation
+major,normal,Fulltext search with a LIKE on bugs.short_desc is too slow.,fulltext search with a like on bugs.short_desc is too slow.
+major,normal,All webservice methods fail if a string has upper-ASCII characters in it,all webservice methods fail if a string has upper-ascii characters in it
+major,normal,[Oracle] DROP INDEX doesn't hash the index name,[oracle] drop index doesn't hash the index name
+major,normal,The changelog on bugzilla.org needs a new column for the 3.2 branch,the changelog on bugzilla.org needs a new column for the 3.2 branch
+minor,normal,Extra space included in hyperlink to commenter mailto,extra space included in hyperlink to commenter mailto
+major,normal,Internet Explorer 7 does not show resolution_settings when changing bug_status,internet explorer 7 does not show resolution_settings when changing bug_status
+minor,normal,The sudo session UI lets you select several users to impersonate at once,the sudo session ui lets you select several users to impersonate at once
+minor,normal,<select> is not escaped in the API documentation,<select> is not escaped in the api documentation
+minor,normal,OS sniffing doesn't detect OSX 10.5,os sniffing doesn't detect osx 10.5
+major,normal,"bug 478173 changed the handling of bz_default_hidden, causing breakage","bug 478173 changed the handling of bz_default_hidden, causing breakage"
+minor,normal,Do not pass the same columns twice to the SQL query,do not pass the same columns twice to the sql query
+minor,normal,"UI uses ""Find"" and ""Search"" interchangeably","ui uses ""find"" and ""search"" interchangeably"
+major,normal,add_see_also and remove_see_also don't call check_can_change_field,add_see_also and remove_see_also don't call check_can_change_field
+minor,normal,buglist header is still displayed when there are no bugs in the list,buglist header is still displayed when there are no bugs in the list
+major,normal,calls to bz_alter_column on FK referenced columns will lose their referenced status in bz_schema unless the REFERENCES hash is included,calls to bz_alter_column on fk referenced columns will lose their referenced status in bz_schema unless the references hash is included
+minor,normal,May not be able to upgrade to future versions because of existing data/nomail code,may not be able to upgrade to future versions because of existing data/nomail code
+minor,normal,"English string ""From update of attachment"" in localized installations","english string ""from update of attachment"" in localized installations"
+minor,normal,Non-root jobqueue.pl cannot write to data/mailer.testfile,non-root jobqueue.pl cannot write to data/mailer.testfile
+major,normal,Custom field that should appear only when Resolution is FIXED is not displayed when changing bug to RESOLVED FIXED,custom field that should appear only when resolution is fixed is not displayed when changing bug to resolved fixed
+major,normal,"Closed bugs are always FIXED, in the <select> in the UI","closed bugs are always fixed, in the <select> in the ui"
+major,normal,SECURITY: LogOut Doesn't Work if Password Update is Attempted and Fails,security: logout doesn't work if password update is attempted and fails
+minor,normal,Template Hooks cannot be utilized without extensions/create.pl,template hooks cannot be utilized without extensions/create.pl
+minor,normal,anyexact doesn't properly trim values in the list,anyexact doesn't properly trim values in the list
+minor,normal,_sync_fulltext() not called when (un)setting an existing comment as private,_sync_fulltext() not called when (un)setting an existing comment as private
+minor,normal,bug_status_type does not work as a query parameter,bug_status_type does not work as a query parameter
+minor,normal,"CSS and JS expiry scheme doesn't work with mod_perl enabled, clobbers error log","css and js expiry scheme doesn't work with mod_perl enabled, clobbers error log"
+major,normal,"When viewing a bug that is the result of a saved search, the buglist and 'show last search results' links belong to a different search","when viewing a bug that is the result of a saved search, the buglist and 'show last search results' links belong to a different search"
+minor,normal,User.get doesn't require its required parameters and include_disabled is misdocumented,user.get doesn't require its required parameters and include_disabled is misdocumented
+major,normal,Quicksearch only works for ASCII strings (when quoted),quicksearch only works for ascii strings (when quoted)
+minor,normal,legal_values() shouldn't assume that someone else already loaded required modules,legal_values() shouldn't assume that someone else already loaded required modules
+major,normal,[SECURITY] Prevent directory browsing in extensions/,[security] prevent directory browsing in extensions/
+minor,normal,"""Reset Assignee to default"" and ""Reset QA Contact to default"" should only be checked when the assignee/qa-contact is the default","""reset assignee to default"" and ""reset qa contact to default"" should only be checked when the assignee/qa-contact is the default"
+major,normal,CDocumentSetupParticipant must not install a default partitioner,cdocumentsetupparticipant must not install a default partitioner
+major,normal,Remove killer.cpp and killer.h,remove killer.cpp and killer.h
+major,normal,MBS: explicit rules generated for each file if the project location contains spec chars,mbs: explicit rules generated for each file if the project location contains spec chars
+minor,normal,org.eclipse.cdt.core.parser.CodeReader defects,org.eclipse.cdt.core.parser.codereader defects
+major,normal,CModelBuilder2 does not set ICElementKind correctly.,cmodelbuilder2 does not set icelementkind correctly.
+major,normal,[Project Model] CoreModel.create(IFile) cannot be used in jobs,[project model] coremodel.create(ifile) cannot be used in jobs
+minor,normal,[Project paths UI] Exclusion pattern dialog shows JAVA example,[project paths ui] exclusion pattern dialog shows java example
+major,normal,Open Definition gets confused by forward class declaration,open definition gets confused by forward class declaration
+major,normal,".cproject written on every build, bad for Team",".cproject written on every build, bad for team"
+minor,normal,todo variable needed for templates,todo variable needed for templates
+minor,normal,Can't add multiple source folders simultaneously,can't add multiple source folders simultaneously
+major,normal,"[content assist] using C, static variables defined in file scope can't be ctrl-space completed.","[content assist] using c, static variables defined in file scope can't be ctrl-space completed."
+minor,normal,Switching build configurations should not save .cproject,switching build configurations should not save .cproject
+minor,normal,Scanner incorrectly handles #include line with macro,scanner incorrectly handles #include line with macro
+major,normal,Other Objects on Win,other objects on win
+major,normal,Parser gets confused by templates even without index,parser gets confused by templates even without index
+major,normal,"CygPath#getFileName will not return when ""name"" is empty","cygpath#getfilename will not return when ""name"" is empty"
+minor,normal,C Block comment closes on next line when # is a first character on line,c block comment closes on next line when # is a first character on line
+minor,normal,Rebuild of index on project import,rebuild of index on project import
+minor,normal,AbstractIndexerTask does not parse Fortran linkage,abstractindexertask does not parse fortran linkage
+major,normal,ErrorParserManager NPEs on EFS project,errorparsermanager npes on efs project
+minor,normal,Improve lexicographical sort order in the Outline view,improve lexicographical sort order in the outline view
+minor,normal,Compound literals are not recognized,compound literals are not recognized
+minor,normal,TVT35:TCT615: SVE: English element type strings,tvt35:tct615: sve: english element type strings
+major,normal,Newline characters in GDB output not processed,newline characters in gdb output not processed
+minor,normal,DocCommentOwnerManager doesn't use the DefaultScope for settings,doccommentownermanager doesn't use the defaultscope for settings
+minor,normal,"""open definition"" chooses first matching method even in wrong class","""open definition"" chooses first matching method even in wrong class"
+minor,normal,Executor in DsfSession class should be final,executor in dsfsession class should be final
+major,normal,Index fails in 6.0.1,index fails in 6.0.1
+minor,normal,[Mac] Toggle Source/Header has invalid key binding,[mac] toggle source/header has invalid key binding
+minor,normal,'Add new expression' can end up in the middle of Expression list,'add new expression' can end up in the middle of expression list
+minor,normal,"[DSF Disassembly] When location combo box has focus, 'Home' key shouldn't jump to PC address","[dsf disassembly] when location combo box has focus, 'home' key shouldn't jump to pc address"
+minor,normal,Potential NPE in C++ Search when CodeReader cannot be obtained for a IFL,potential npe in c++ search when codereader cannot be obtained for a ifl
+minor,normal,[Disassembly] Improve javadoc for disassembly service,[disassembly] improve javadoc for disassembly service
+minor,normal,access to array members is broken right after Index->Rebuild under specific circumstances,access to array members is broken right after index->rebuild under specific circumstances
+major,normal,"No source available for ""main()""","no source available for ""main()"""
+major,normal,Changes in header files do not trigger project changes required for build,changes in header files do not trigger project changes required for build
+minor,normal,Editor places syntax error marker on expressions like void(x);,editor places syntax error marker on expressions like void(x);
+major,normal,NPE in DiscoveredPathInfo,npe in discoveredpathinfo
+major,normal,[vm][cache] Stack frames missing in debug view,[vm][cache] stack frames missing in debug view
+major,normal,DSF launcher configurations mess up run mode launching,dsf launcher configurations mess up run mode launching
+major,normal,Disassembly truncates 64bit instruction addresses,disassembly truncates 64bit instruction addresses
+minor,normal,[tests] Eliminate the 1s wait at start of each DSF-GDB test.,[tests] eliminate the 1s wait at start of each dsf-gdb test.
+minor,normal,"Weird name for methods when using generates getter and setters on variable ""ID""","weird name for methods when using generates getter and setters on variable ""id"""
+major,normal,Invoking CDT Builder takes over 1 minute for managed project,invoking cdt builder takes over 1 minute for managed project
+minor,normal,"Move ""Editor problem annotation"" preference","move ""editor problem annotation"" preference"
+minor,normal,"dereferencing iterator results in ""field could not be resolved"" error","dereferencing iterator results in ""field could not be resolved"" error"
+minor,normal,New Class wizard doesn't check for C++ keywords during validation,new class wizard doesn't check for c++ keywords during validation
+major,normal,Bug in Translation.getLanguage,bug in translation.getlanguage
+minor,normal,client.mk fast-update broken under Cygwin,client.mk fast-update broken under cygwin
+major,normal,need to construct native menus on window load,need to construct native menus on window load
+major,normal,XForms Extension Causes Segmentation Fault In GNU/Linux,xforms extension causes segmentation fault in gnu/linux
+minor,normal,JS_CallFunctionName should return the same as JS_CallFunctionValue,js_callfunctionname should return the same as js_callfunctionvalue
+major,normal,"new Date (1899, 0).toLocaleString() causes abnormal program termination if compiled with VC 8","new date (1899, 0).tolocalestring() causes abnormal program termination if compiled with vc 8"
+minor,normal,nsDiskCacheDevice: Memory and codesize optimisations,nsdiskcachedevice: memory and codesize optimisations
+major,normal,crash @ [js_HashString() line 2813] in e4x/Regress/regress-319872.js,crash @ [js_hashstring() line 2813] in e4x/regress/regress-319872.js
+major,normal,Reports previous parameter as incorrect when referencing to a property of an undefined variable,reports previous parameter as incorrect when referencing to a property of an undefined variable
+major,normal,Chrome Registry generates complete screwed up chrome.manifest files,chrome registry generates complete screwed up chrome.manifest files
+major,normal,[1.0.8] Context menu broken on form elements,[1.0.8] context menu broken on form elements
+major,normal,Don't commit the IME composition string when Mozilla is deactivated,don't commit the ime composition string when mozilla is deactivated
+major,normal,UMW nsScriptableUnicodeConverter::FinishWithLength overwrites end of buffer,umw nsscriptableunicodeconverter::finishwithlength overwrites end of buffer
+minor,normal,Can't make non-jar chrome if target contains non-letters,can't make non-jar chrome if target contains non-letters
+major,normal,Show Only This Frame XSS,show only this frame xss
+major,normal,nsZipArchive::Test shouldn't try to ExtractFile on directories,nsziparchive::test shouldn't try to extractfile on directories
+major,normal,(1.8 branch) assertion from javascript alerts,(1.8 branch) assertion from javascript alerts
+major,normal,enabled state needs to be actively updated based on DOM activity,enabled state needs to be actively updated based on dom activity
+minor,normal,The selected application name is not displayed on Download Action.,the selected application name is not displayed on download action.
+minor,normal,gFastLoadService_ exported unnecessarily,gfastloadservice_ exported unnecessarily
+major,normal,Make webapps session storage follow the cookie prefs,make webapps session storage follow the cookie prefs
+minor,normal,Remove unused nsTextFrame mPresContext,remove unused nstextframe mprescontext
+minor,normal,Decompiler can't make up its mind for <x/>.@*,decompiler can't make up its mind for <x/>.@*
+major,normal,nsIContent::GetAttr returning false when the attribute is set (and vice-versa) in 1.8.1?,nsicontent::getattr returning false when the attribute is set (and vice-versa) in 1.8.1?
+minor,normal,Memory leak in ZIP_OpenArchive (modules/libjar/nsZipArchive.cpp),memory leak in zip_openarchive (modules/libjar/nsziparchive.cpp)
+major,normal,"Regression, location bar no longer has accessible name","regression, location bar no longer has accessible name"
+minor,normal,Replace costly zip->GetEntry()->isSynthetic with check for '/' at end of name,replace costly zip->getentry()->issynthetic with check for '/' at end of name
+minor,normal,Error messages for TypeErrors often decompile the wrong part of an expression,error messages for typeerrors often decompile the wrong part of an expression
+minor,normal,Defaults needed for range control,defaults needed for range control
+minor,normal,Dead code in buildASN1ObjectFromDER (security/manager/ssl/src/nsNSSASN1Object.cpp),dead code in buildasn1objectfromder (security/manager/ssl/src/nsnssasn1object.cpp)
+major,normal,Painted caret ghost/remnant left in HTML mail compose on Enter/Return.,painted caret ghost/remnant left in html mail compose on enter/return.
+major,normal,"Assert fail: cg->stackDepth >= 0, at jsemit.c:164","assert fail: cg->stackdepth >= 0, at jsemit.c:164"
+major,normal,Compose page does not come up in Yahoo mail (not beta),compose page does not come up in yahoo mail (not beta)
+minor,normal,Increased Rlk (leak) on balsa after landing of bug 354787,increased rlk (leak) on balsa after landing of bug 354787
+major,normal,tree-table accessibility information is incorrect,tree-table accessibility information is incorrect
+minor,normal,invalid error message using inline schemas: Ignoring dup schema,invalid error message using inline schemas: ignoring dup schema
+major,normal,"""ASSERTION: Some frame destructors were not called""","""assertion: some frame destructors were not called"""
+minor,normal,[Pinstripe] Disabled default buttons should never be blue,[pinstripe] disabled default buttons should never be blue
+minor,normal,IS_LOW_SURROGATE conflicts with winnls.h,is_low_surrogate conflicts with winnls.h
+major,normal,nsIPrefBranch::prefHasUserValue should document the fact that a pref no longer has a user set value if it is set to its default value,nsiprefbranch::prefhasuservalue should document the fact that a pref no longer has a user set value if it is set to its default value
+major,normal,Text is written on unexpected place when pressing Ctrl+click on a input field that is in table cell.,text is written on unexpected place when pressing ctrl+click on a input field that is in table cell.
+minor,normal,Comment refers to non-existent method,comment refers to non-existent method
+major,normal,version 3 alpha 1 (20070109),version 3 alpha 1 (20070109)
+minor,normal,Rearrange JSContext to reduce code size,rearrange jscontext to reduce code size
+major,normal,nsEffectiveTLDService::getEffectiveTLDLength returns 2 for .co.uk domains,nseffectivetldservice::geteffectivetldlength returns 2 for .co.uk domains
+major,normal,set cairo endianness macros in a sane way,set cairo endianness macros in a sane way
+major,normal,RangedSelect creates invalid ranges in trees not yet used,rangedselect creates invalid ranges in trees not yet used
+minor,normal,Decompiler outputs NaN or Infinity where it shouldn't,decompiler outputs nan or infinity where it shouldn't
+minor,normal,One Tooltip Listener to rule them all,one tooltip listener to rule them all
+minor,normal,Incorrect uneval for ({'' setter: function(){}}),incorrect uneval for ({'' setter: function(){}})
+minor,normal,"WARNING: Don't call ContinueInterruptedParsing on a blocked parser.: file nsParser.cpp, line 1105","warning: don't call continueinterruptedparsing on a blocked parser.: file nsparser.cpp, line 1105"
+minor,normal,768 byte leak in MySpell,768 byte leak in myspell
+minor,normal,could spidermonkey please return tabs as escaped elements in Function.toString,could spidermonkey please return tabs as escaped elements in function.tostring
+major,normal,Swapped image from onmouseover is offset/positioned incorrectly,swapped image from onmouseover is offset/positioned incorrectly
+minor,normal,layout-debug component does not build,layout-debug component does not build
+minor,normal,Lazy creation of nsProperties object for imgContainer,lazy creation of nsproperties object for imgcontainer
+minor,normal,Remove unused (and unimplemented) CP932 converters,remove unused (and unimplemented) cp932 converters
+major,normal,Txul regresssion after XUL popup rewrite landed,txul regresssion after xul popup rewrite landed
+major,normal,"Gmail , compose mail, cursor missing in textfield","gmail , compose mail, cursor missing in textfield"
+major,normal,No cursor (caret) visible in mail compose window,no cursor (caret) visible in mail compose window
+major,normal,"""ASSERTION: Textrun cache not empty!"" on shutdown if domwindows have leaked","""assertion: textrun cache not empty!"" on shutdown if domwindows have leaked"
+minor,normal,javascript tab widget disabled attribute update do nothing,javascript tab widget disabled attribute update do nothing
+minor,normal,Contextual menus via Right-/Ctrl-click not Mac-like,contextual menus via right-/ctrl-click not mac-like
+major,normal,Removing iframe with javascript: URL can cause the javascript: URL to open in a new window,removing iframe with javascript: url can cause the javascript: url to open in a new window
+minor,normal,Inline javascript code dramatically slower than the same code placed in a function,inline javascript code dramatically slower than the same code placed in a function
+minor,normal,Use NS_IMPL_ISUPPPORTS macros where possible,use ns_impl_isuppports macros where possible
+minor,normal,remove .doubleclick.net from network.dns.ipv4OnlyDomains,remove .doubleclick.net from network.dns.ipv4onlydomains
+minor,normal,Leak in nsInstallExecute::toString (xpinstall/src/nsInstallExecute.cpp),leak in nsinstallexecute::tostring (xpinstall/src/nsinstallexecute.cpp)
+major,normal,"ASSERTION: read cursor is bad: 'mReadCursor != mWriteCursor', file xpcom/io/nsPipe3.cpp, line 539","assertion: read cursor is bad: 'mreadcursor != mwritecursor', file xpcom/io/nspipe3.cpp, line 539"
+major,normal,font fallback does not respect stylesheet font list,font fallback does not respect stylesheet font list
+minor,normal,"""ASSERTION: didn't subtract all that we added"" with <select>, <div style=""margin: 0 100%;"">","""assertion: didn't subtract all that we added"" with <select>, <div style=""margin: 0 100%;"">"
+minor,normal,double-clicking a word followed by link selects the first word of the link text,double-clicking a word followed by link selects the first word of the link text
+minor,normal,Wrong check for duplicated arguments in fun_xdrObject decoder,wrong check for duplicated arguments in fun_xdrobject decoder
+minor,normal,nsEffectiveTLDService::getEffectiveTLDLength shouldn't return a misleading length in case of IP addresses,nseffectivetldservice::geteffectivetldlength shouldn't return a misleading length in case of ip addresses
+minor,normal,<legend> changed from display:none is shown inside the fieldset rather than on its border,<legend> changed from display:none is shown inside the fieldset rather than on its border
+major,normal,"extra focus (hidden) event fired when tabbing away from combobox, resulting in unidentified state for screen readers.","extra focus (hidden) event fired when tabbing away from combobox, resulting in unidentified state for screen readers."
+major,normal,minefield memory usage keeps growing as png images are dynamically loaded (maps.google.com),minefield memory usage keeps growing as png images are dynamically loaded (maps.google.com)
+minor,normal,Inline svg does not resize when window is shrunk and expanded,inline svg does not resize when window is shrunk and expanded
+major,normal,can't pan maps by dragging on maps.live.com,can't pan maps by dragging on maps.live.com
+major,normal,Investigate improvements for system font handling,investigate improvements for system font handling
+minor,normal,Characters in monospaced text display don't always line up,characters in monospaced text display don't always line up
+major,normal,Browser window comes to foreground while loading a page,browser window comes to foreground while loading a page
+major,normal,listbox border disappears when scrolling it on GTK.,listbox border disappears when scrolling it on gtk.
+minor,normal,"""function is not a function""","""function is not a function"""
+major,normal,"""ASSERTION: Creating ContinuingTextFrame, but there is no more content"" with -moz-column, rtl","""assertion: creating continuingtextframe, but there is no more content"" with -moz-column, rtl"
+major,normal,failure to paint sometimes with missing glyphs for parts of stretchy characters,failure to paint sometimes with missing glyphs for parts of stretchy characters
+major,normal,Land bug 384304 on the 1.8 branch for all non-Firefox products,land bug 384304 on the 1.8 branch for all non-firefox products
+major,normal,Main content panel is not rendered for all WebCT/Blackboard installations,main content panel is not rendered for all webct/blackboard installations
+minor,normal,Dynamic changes to table-layout property have no visible effect,dynamic changes to table-layout property have no visible effect
+major,normal,"Assertion when executing script: PCVAL_TO_OBJECT(entry->vword) == JSVAL_TO_OBJECT(v_), at jsinterp.c:4609","assertion when executing script: pcval_to_object(entry->vword) == jsval_to_object(v_), at jsinterp.c:4609"
+minor,normal,Aqua focus ring is cut off after form autocomplete goes away,aqua focus ring is cut off after form autocomplete goes away
+major,normal,Message Security dialog: Certificates table incomplete,message security dialog: certificates table incomplete
+minor,normal,getPathSegAtLength() causes nsSVGPathSegMovetoAbs to leak,getpathsegatlength() causes nssvgpathsegmovetoabs to leak
+major,normal,Elements with position:fixed jump while scrolling,elements with position:fixed jump while scrolling
+major,normal,Labels of radio buttons and checkboxes are drawn too low,labels of radio buttons and checkboxes are drawn too low
+major,normal,Text starting with zwnj is shown as ending with a random character,text starting with zwnj is shown as ending with a random character
+minor,normal,JPEG images dragged to the Finder have their file extensions changed to .jfif,jpeg images dragged to the finder have their file extensions changed to .jfif
+major,normal,Code running in context of hiddenDOMWindow runs unprivileged?,code running in context of hiddendomwindow runs unprivileged?
+major,normal,No focus event when returning focus to the Location bar from a search result list item,no focus event when returning focus to the location bar from a search result list item
+major,normal,showing an embedded Browser without giving it content does not draw a blank background,showing an embedded browser without giving it content does not draw a blank background
+major,normal,script stack space quota is exhausted,script stack space quota is exhausted
+major,normal,Hebrew IDN doesn't work,hebrew idn doesn't work
+minor,normal,the outline of the border for -moz-border-radius is not shown in particular circumstances,the outline of the border for -moz-border-radius is not shown in particular circumstances
+minor,normal,importNode / adoptNode on MathML should bring in mathml.css,importnode / adoptnode on mathml should bring in mathml.css
+minor,normal,MathML attribute->style mapping hits security error due to script on the stack,mathml attribute->style mapping hits security error due to script on the stack
+minor,normal,SPI_GETFLATMENU does not fail on Windows 2000 and can even return TRUE,spi_getflatmenu does not fail on windows 2000 and can even return true
+major,normal,Put back state change event when doc starts loading (e. g. when pressing ENTER on a link),put back state change event when doc starts loading (e. g. when pressing enter on a link)
+major,normal,Running a process synchronously within a thread freezes Firefox 3 during process execution,running a process synchronously within a thread freezes firefox 3 during process execution
+minor,normal,Remove some duplicate reftest manifest entries,remove some duplicate reftest manifest entries
+major,normal,media/liboggplay needs COPYING file containing appropriate license,media/liboggplay needs copying file containing appropriate license
+minor,normal,Wrong interpretation of escape sequence in charset iso-2022-kr,wrong interpretation of escape sequence in charset iso-2022-kr
+minor,normal,c++ style comment in js/src/jsemit.c,c++ style comment in js/src/jsemit.c
+major,normal,Drag and Drop not working,drag and drop not working
+major,normal,Code processes differently in 3RC1 than in 2.x or MSIE,code processes differently in 3rc1 than in 2.x or msie
+minor,normal,NanoAssert doesn't end the message with a line break,nanoassert doesn't end the message with a line break
+major,normal,nanojit assertions defy automated testing,nanojit assertions defy automated testing
+major,normal,Unneeded <transformiix:root /> elements as a result of XSL transformation.,unneeded <transformiix:root /> elements as a result of xsl transformation.
+minor,normal,Esc key should cancel out of Ctrl+Tab panel,esc key should cancel out of ctrl+tab panel
+major,normal,navigator.onLine doesn't correctly update when network connectivity changes,navigator.online doesn't correctly update when network connectivity changes
+major,normal,implement user font set object,implement user font set object
+major,normal,buggy inCond propagation in js_FoldConstants,buggy incond propagation in js_foldconstants
+minor,normal,c++ style comment in parser/expat/lib/moz_extensions.c,c++ style comment in parser/expat/lib/moz_extensions.c
+major,normal,right-click on windowless plugins shows Firefox context menu,right-click on windowless plugins shows firefox context menu
+minor,normal,File permissions get modified while zipping an attachment,file permissions get modified while zipping an attachment
+major,normal,"Canvas - PNGs without transparency paint 10x slower on Windows, not Mac.","canvas - pngs without transparency paint 10x slower on windows, not mac."
+major,normal,"FF3 :Table with ""table-layout: fixed"" is not rendered correctly even when width specified on cell","ff3 :table with ""table-layout: fixed"" is not rendered correctly even when width specified on cell"
+minor,normal,colordepth.html TEST-UNEXPECTED-FAIL on my Windows 2000,colordepth.html test-unexpected-fail on my windows 2000
+minor,normal,Test for jar.mn in make to avoid invoking a subshell,test for jar.mn in make to avoid invoking a subshell
+major,normal,Firefox 3 onLoad event fireing before the page is fully loaded.,firefox 3 onload event fireing before the page is fully loaded.
+major,normal,Adobe Flash character map is incorrectly passing in + (plus sign) as the = (equal sign) keystroke.,adobe flash character map is incorrectly passing in + (plus sign) as the = (equal sign) keystroke.
+major,normal,"Twinopen jumped +15%, Tp3 +2% on Linux, 2008-12-16 02:02","twinopen jumped +15%, tp3 +2% on linux, 2008-12-16 02:02"
+minor,normal,TM: much slower than interpreter with short loop with |let|,tm: much slower than interpreter with short loop with |let|
+minor,normal,Compiler warnings from landing of bug 441782,compiler warnings from landing of bug 441782
+major,normal,Get Error during XSLT transformation: Waiting for …,get error during xslt transformation: waiting for …
+major,normal,1150->1200 SS perf loss due to extra inlining cost in patch for bug 470300,1150->1200 ss perf loss due to extra inlining cost in patch for bug 470300
+minor,normal,nsScriptSecurityManager::Init shouldn't treat failure of InitPrefs as fatal,nsscriptsecuritymanager::init shouldn't treat failure of initprefs as fatal
+major,normal,TM: trace-test.js should throw an error when |test.jitstats| contains an unrecognized property name,tm: trace-test.js should throw an error when |test.jitstats| contains an unrecognized property name
+major,normal,Bug 373701 regressed on trunk and 1.9.1,bug 373701 regressed on trunk and 1.9.1
+major,normal,Firefox does not start playback of an ogg/vorbis audio stream.,firefox does not start playback of an ogg/vorbis audio stream.
+major,normal,(0.5).toFixed(0) === 0,(0.5).tofixed(0) === 0
+minor,normal,Add link in readme to moz-central,add link in readme to moz-central
+minor,normal,Should check the scrolling direction in nsMouseWheelTransaction,should check the scrolling direction in nsmousewheeltransaction
+major,normal,ARIA controls with STATE_MIXED must not have STATE_CHECKED set also,aria controls with state_mixed must not have state_checked set also
+major,normal,"Tests from bug 445886 (test_unicode_noncharacters_utf8.html, say) failing randomly","tests from bug 445886 (test_unicode_noncharacters_utf8.html, say) failing randomly"
+minor,normal,INS_CONSTPTR should not cast to void*,ins_constptr should not cast to void*
+major,normal,cairo-qt fails to build,cairo-qt fails to build
+major,normal,Wrong handling of SOCKS v5 CONNECT Replies from socks server.,wrong handling of socks v5 connect replies from socks server.
+minor,normal,Allow passing charset to CSSLoader->LoadSheet(),allow passing charset to cssloader->loadsheet()
+major,normal,Rendering errors with jQuery and ClearType,rendering errors with jquery and cleartype
+major,normal,"Exception... ""Cannot find interface information for parameter arg 0 [nsIDOMWindowInternal.pkcs11","exception... ""cannot find interface information for parameter arg 0 [nsidomwindowinternal.pkcs11"
+minor,normal,Some tests leave (temp) directories behind,some tests leave (temp) directories behind
+major,normal,Quickstubs allow pages to mess with native anonymous content,quickstubs allow pages to mess with native anonymous content
+major,normal,"Unexpected ReferenceError when using ""new Function()""","unexpected referenceerror when using ""new function()"""
+minor,normal,Cleanup scale and translate in nsSVGElement similar to the new style SVG classes,cleanup scale and translate in nssvgelement similar to the new style svg classes
+major,normal,Packed JS that works in Firefox 3.0 and all other browsers fails in Firefox 3.5,packed js that works in firefox 3.0 and all other browsers fails in firefox 3.5
+minor,normal,"Inconsistent layout with <col style=""visibility:collapse"">","inconsistent layout with <col style=""visibility:collapse"">"
+minor,normal,Hidden form inputs still display a border if one is set for all input elements,hidden form inputs still display a border if one is set for all input elements
+major,normal,"Firefox does not load CSS and images when loading a secure (SSL, https) page for the first time (or after ‘clear private data’) and requires refresh to load properly.","firefox does not load css and images when loading a secure (ssl, https) page for the first time (or after ‘clear private data’) and requires refresh to load properly."
+minor,normal,nsSVGOuterSVGFrame::Paint unused unused variable ‘presContext’; unused function UncompressIndex,nssvgoutersvgframe::paint unused unused variable ‘prescontext’; unused function uncompressindex
+major,normal,Wonky rendering with Seamonkey with gcc >= 4.4.0.,wonky rendering with seamonkey with gcc >= 4.4.0.
+major,normal,"When an OBJECT_SHOW event is fired, its MSAA states are not properly set yet.","when an object_show event is fired, its msaa states are not properly set yet."
+minor,normal,Implement GetToggledKeyState on OS/2,implement gettoggledkeystate on os/2
+minor,normal,Use unsigned const integers in ssltunnel for things that should never be signed,use unsigned const integers in ssltunnel for things that should never be signed
+minor,normal,above website took down  Firefox  version  3.07,above website took down firefox version 3.07
+minor,normal,warning C4091: 'typedef ' : ignored on left of 'nanojit::GuardRecord' when no variable is declared,warning c4091: 'typedef ' : ignored on left of 'nanojit::guardrecord' when no variable is declared
+major,normal,Function.prototype no longer extends native functions,function.prototype no longer extends native functions
+minor,normal,warning: unused variable ‘tmp’ with Trace implementation that does nothing,warning: unused variable ‘tmp’ with trace implementation that does nothing
+major,normal,HTML5 offline resources doesn't work,html5 offline resources doesn't work
+minor,normal,"<test_loadflags.html> intermittently fails, on ""Win2k3 comm-central dep unit test""","<test_loadflags.html> intermittently fails, on ""win2k3 comm-central dep unit test"""
+minor,normal,colgroup width tag is not overriden when col width is specified,colgroup width tag is not overriden when col width is specified
+minor,normal,XPC_SJOW_Call leaks args if JS_GetFunctionObject(callWrapper) yields null,xpc_sjow_call leaks args if js_getfunctionobject(callwrapper) yields null
+major,normal,nsGlobalModalWindow traverses mArguments twice,nsglobalmodalwindow traverses marguments twice
+minor,normal,[PATCH] Fix JS debugger crash on 64-bit: don't truncate PC to jsuint in jsds_FilterHook,[patch] fix js debugger crash on 64-bit: don't truncate pc to jsuint in jsds_filterhook
+major,normal,implement NPAPI event models for Mac OS X,implement npapi event models for mac os x
+major,normal,Hanging when changing width of main window - on BBC,hanging when changing width of main window - on bbc
+major,normal,jar: protocol file listing shows zips as empty,jar: protocol file listing shows zips as empty
+minor,normal,document.implementation != document.implementation,document.implementation != document.implementation
+major,normal,RFC 2616 1.3 Response Cacheability issue with XHR - Ajax connections cache refresh leading to huge bandwidth and server hits overhead,rfc 2616 1.3 response cacheability issue with xhr - ajax connections cache refresh leading to huge bandwidth and server hits overhead
+major,normal,[patch] sparc linux lacks sync_instruction_memory rendering xulrunner unbuildable,[patch] sparc linux lacks sync_instruction_memory rendering xulrunner unbuildable
+minor,normal,"Unexpected lexing: ""2for"" is accepted in array comprehension","unexpected lexing: ""2for"" is accepted in array comprehension"
+major,normal,background image disappears after table loaded and when scrolling,background image disappears after table loaded and when scrolling
+minor,normal,imglib jpeg decoder won't link without the encoder,imglib jpeg decoder won't link without the encoder
+minor,normal,"nsIBoxObject::GetScreenX/Y returns device pixels, not css pixels","nsiboxobject::getscreenx/y returns device pixels, not css pixels"
+major,normal,nsIDOMFileError error code for ABORT_ERR does not match the specification,nsidomfileerror error code for abort_err does not match the specification
+minor,normal,JavaScript delete operation on Object properties unexpectedly slow,javascript delete operation on object properties unexpectedly slow
+minor,normal,"Checking ""Remember for this site"" stops prompt from working on file:// URIs","checking ""remember for this site"" stops prompt from working on file:// uris"
+minor,normal,object-to-object conversion invokes valueOf in violation of ECMA-262 Ed.3,object-to-object conversion invokes valueof in violation of ecma-262 ed.3
+major,normal,"jstests.py throws an exception when it can't get the directory name for ""jstests.list""","jstests.py throws an exception when it can't get the directory name for ""jstests.list"""
+major,normal,XMLHttpRequest  truncates UTF-8 encoded strings containing Code Point 0x00,xmlhttprequest truncates utf-8 encoded strings containing code point 0x00
+major,normal,"After updating to 3.6, the Wikipedia ""preview"" button now occasionally deletes my edits","after updating to 3.6, the wikipedia ""preview"" button now occasionally deletes my edits"
+major,normal,"When multi-byte letter is included in  the path, the detection of plug-in dll fails","when multi-byte letter is included in the path, the detection of plug-in dll fails"
+major,normal,"Post body not preserved after HTTP 307 redirection, in Firefox 3.6","post body not preserved after http 307 redirection, in firefox 3.6"
+major,normal,dwrite font list not handling font substitutes,dwrite font list not handling font substitutes
+minor,normal,It is possible to cut off beforeunload message by using null bytes,it is possible to cut off beforeunload message by using null bytes
+minor,normal,C++ style comment in C unit modules/plugin/default/unix/npunix.c,c++ style comment in c unit modules/plugin/default/unix/npunix.c
+major,normal,synthetic variations reftest failing with dwrite enabled,synthetic variations reftest failing with dwrite enabled
+minor,normal,ReadAnnotationEntry leaks key if nsCStringKey sets rv to failure,readannotationentry leaks key if nscstringkey sets rv to failure
+minor,normal,"When caret is between two links, focus should move to the second one","when caret is between two links, focus should move to the second one"
+major,normal,"""ASSERTION: Value of subject is not set: 'subjectValue', file .../nsRDFBinding.cpp, line 286""","""assertion: value of subject is not set: 'subjectvalue', file .../nsrdfbinding.cpp, line 286"""
+major,normal,"Cocoa event model plugins don't get repeat key events, they should","cocoa event model plugins don't get repeat key events, they should"
+major,normal,Caret should refer the actual text color instead of the value of CSS color property,caret should refer the actual text color instead of the value of css color property
+major,normal,elements missing from innerHTML in latest Minefield,elements missing from innerhtml in latest minefield
+minor,normal,nsEditorEventListener should store its owner as nsEditor rather than nsIEditor,nseditoreventlistener should store its owner as nseditor rather than nsieditor
+major,normal,add support for Cocoa NPAPI NPCocoaEventWindowFocusChanged events,add support for cocoa npapi npcocoaeventwindowfocuschanged events
+minor,normal,[HTML5] Revise the translator README to cover all makefile functionality,[html5] revise the translator readme to cover all makefile functionality
+major,normal,cleanup oc_sb_create_plane_mapping,cleanup oc_sb_create_plane_mapping
+minor,normal,warning: ‘resource’ may be used uninitialized in RDFContentSinkImpl::~RDFContentSinkImpl(),warning: ‘resource’ may be used uninitialized in rdfcontentsinkimpl::~rdfcontentsinkimpl()
+minor,normal,mouse3 does not work on an inactive window,mouse3 does not work on an inactive window
+minor,normal,Fastback navigation sends bogus state change notifications to refresh listeners,fastback navigation sends bogus state change notifications to refresh listeners
+minor,normal,FileMgr::FileMgr leaks st,filemgr::filemgr leaks st
+major,normal,Firefox 3.6.4 gets different response from server in comparison to Firefox 3.6.3 in the same page,firefox 3.6.4 gets different response from server in comparison to firefox 3.6.3 in the same page
+major,normal,WebGL doesn't work using OSmesa,webgl doesn't work using osmesa
+major,normal,Content area randomly turns black or white with DirectWrite enabled,content area randomly turns black or white with directwrite enabled
+major,normal,Random vertical lines appearing.,random vertical lines appearing.
+major,normal,Invalid read [@ JSC::Yarr::CharacterClassConstructor::addSorted],invalid read [@ jsc::yarr::characterclassconstructor::addsorted]
+major,normal,Intentional XPT leak interferes with leak debugging,intentional xpt leak interferes with leak debugging
+major,normal,Cookies deleted via preferences menu are not removed form cookies.sqlite database,cookies deleted via preferences menu are not removed form cookies.sqlite database
+major,normal,Mozilla does not correctly handle multiple plugins for the same mime type,mozilla does not correctly handle multiple plugins for the same mime type
+major,normal,Firefox hangs after detaching the second tab by dropping it onto the desktop,firefox hangs after detaching the second tab by dropping it onto the desktop
+minor,normal,Merge nsIDOMNSCSS2Properties and nsIDOMSVGCSS2Properties into nsIDOMCSS2Properties,merge nsidomnscss2properties and nsidomsvgcss2properties into nsidomcss2properties
+major,normal,"Fullscreen in flash video does not hide dock, menubar","fullscreen in flash video does not hide dock, menubar"
+major,normal,dependentlibs.list not updated properly after bug 580407,dependentlibs.list not updated properly after bug 580407
+major,normal,HD WebM videos (e.g. YouTube HTML5 720p) stutter or freeze after 4-12 minutes,hd webm videos (e.g. youtube html5 720p) stutter or freeze after 4-12 minutes
+major,normal,Using createContextualFragment can cause Mozilla to create a new <body> inside the existing <body>,using createcontextualfragment can cause mozilla to create a new <body> inside the existing <body>
+major,normal,Performance Hit in D2D -Fish test,performance hit in d2d -fish test
+major,normal,rtl interface displays backwards,rtl interface displays backwards
+major,normal,UI is gray on startup of browser,ui is gray on startup of browser
+major,normal,e10s: ExternalHelperAppChild should still make use of parts of nsExternalAppHandler,e10s: externalhelperappchild should still make use of parts of nsexternalapphandler
+minor,normal,"Changes in .ID, Addition of .KP, .SO","changes in .id, addition of .kp, .so"
+major,normal,Add a blacklist of TLS false start incompatible sites,add a blacklist of tls false start incompatible sites
+minor,normal,"Base href is repeated when reading JS "".href"" attribute of the base tag","base href is repeated when reading js "".href"" attribute of the base tag"
+major,normal,Content-Type header is not preflighted with OPTIONS request in Cross-Site XMLHttpRequest calls (violates CORS),content-type header is not preflighted with options request in cross-site xmlhttprequest calls (violates cors)
+major,normal,Copying from location bar copies the old URL (?),copying from location bar copies the old url (?)
+minor,normal,"Inefficient bytecode for ""(a && b) && c""","inefficient bytecode for ""(a && b) && c"""
+major,normal,Doom cache-entry if writing data and/or metadata fails,doom cache-entry if writing data and/or metadata fails
+major,normal,Make script-inserted external scripts that don't have the async attribute executed in the insertion order,make script-inserted external scripts that don't have the async attribute executed in the insertion order
+major,normal,_HAS_TR1 macro redefinition warning spam when building with MSVC10,_has_tr1 macro redefinition warning spam when building with msvc10
+major,normal,Only blacklist I9000 devices with Android 2.1 (Linux 2.6.29).,only blacklist i9000 devices with android 2.1 (linux 2.6.29).
+major,normal,drop event is not fired when trying to set a value to dataTransfer.dropEffect other than 'move',drop event is not fired when trying to set a value to datatransfer.dropeffect other than 'move'
+minor,normal,Make Shape::initRuntimeState not do its thing with macros,make shape::initruntimestate not do its thing with macros
+major,normal,"Should not send Accept-Encoding: gzip,deflate when requesting audio/video","should not send accept-encoding: gzip,deflate when requesting audio/video"
+major,normal,"[SeaMonkey] mochitest-plain-1: new test fails = ""test_bug574663.html | Ctrl-scrolling should zoom while the user is touching the touchpad - didn't expect 1, but got it""","[seamonkey] mochitest-plain-1: new test fails = ""test_bug574663.html | ctrl-scrolling should zoom while the user is touching the touchpad - didn't expect 1, but got it"""
+major,normal,Running in 32-bit mode makes Firefox extremely slow,running in 32-bit mode makes firefox extremely slow
+major,normal,JavaScript toLocaleString has a nasty memory leak,javascript tolocalestring has a nasty memory leak
+major,normal,Provide support for RTL languages in simple SVG text elements,provide support for rtl languages in simple svg text elements
+major,normal,Require SP1 of VC8 EE to build (successfully),require sp1 of vc8 ee to build (successfully)
+major,normal,Nested A and DIV elements erratically terminate/repeat,nested a and div elements erratically terminate/repeat
+major,normal,Graphical glitches (black & white horizontal stripes) in page content area when scrolling with H/W acceleration,graphical glitches (black & white horizontal stripes) in page content area when scrolling with h/w acceleration
+major,normal,"4.0b8 regression: configure incorrectly errors, reporting --with-system-nspr and --with-nspr-libs/cflags are mutually exclusive","4.0b8 regression: configure incorrectly errors, reporting --with-system-nspr and --with-nspr-libs/cflags are mutually exclusive"
+major,normal,"smooth scrolling with keyboard shortcuts on, but not mouse wheel","smooth scrolling with keyboard shortcuts on, but not mouse wheel"
+major,normal,Scrolling gesture on Alps touchpad zooms instead of scrolling,scrolling gesture on alps touchpad zooms instead of scrolling
+major,normal,reverting closed tab with pushState changes sends request with HTTP_X_REQUESTED_WITH:XMLHttpRequest,reverting closed tab with pushstate changes sends request with http_x_requested_with:xmlhttprequest
+minor,normal,"""ASSERTION: transaction did not execute properly"" involving designMode, execCommand('bold'), MathML","""assertion: transaction did not execute properly"" involving designmode, execcommand('bold'), mathml"
+major,normal,Autocomplete textbox gets corrupted after customizing toolbars,autocomplete textbox gets corrupted after customizing toolbars
+major,normal,setting select.size=0 in DOM causes exception,setting select.size=0 in dom causes exception
+major,normal,Cookie dependency on cache determination for image redirects,cookie dependency on cache determination for image redirects
+minor,normal,Give nsIViewManager::GetRootView a sane signature,give nsiviewmanager::getrootview a sane signature
+major,normal,Telugu rendering goes bad if it does not have a font tag specified,telugu rendering goes bad if it does not have a font tag specified
+minor,normal,Remove nsICSSGroupRule and deCOM methods that came from it,remove nsicssgrouprule and decom methods that came from it
+major,normal,script tag added with innerHTML requires a second script tag before it is executed,script tag added with innerhtml requires a second script tag before it is executed
+major,normal,Firefox 4 cannot find plugins whose path contains high-ascii,firefox 4 cannot find plugins whose path contains high-ascii
+major,normal,JSON.stringify replacer function calls keys twice when values are replaced,json.stringify replacer function calls keys twice when values are replaced
+minor,normal,Only perform checks for ARM SIMD and NEON features when the CPU target is ARM,only perform checks for arm simd and neon features when the cpu target is arm
+major,normal,Function in destructuring assignment can't see up to other variables in the assignment,function in destructuring assignment can't see up to other variables in the assignment
+minor,normal,Remove final XP_MAC remnants,remove final xp_mac remnants
+minor,normal,laptop touchpad scrolling doesn't work on other pages if PDF file is open through browser plugin,laptop touchpad scrolling doesn't work on other pages if pdf file is open through browser plugin
+minor,normal,Clarify comment about MacOS in documentation for nsIURI::Clone,clarify comment about macos in documentation for nsiuri::clone
+minor,normal,Remove the old JSON parser,remove the old json parser
+major,normal,[NSCursor hide] and [NSCursor unhide] not working for OOP plugins on mac,[nscursor hide] and [nscursor unhide] not working for oop plugins on mac
+minor,normal,Remove nsIDOMDocumentStyle,remove nsidomdocumentstyle
+major,normal,Mozilla Central fails to build over Meego Platform(rpmbuild) for armel architecture,mozilla central fails to build over meego platform(rpmbuild) for armel architecture
+minor,normal,"Go to top anchor ""#"" doesn't work in FF7","go to top anchor ""#"" doesn't work in ff7"
+minor,normal,Replace manual refcounting of nsTimeouts in nsGlobalWindow.cpp with equialent nsRefPtr,replace manual refcounting of nstimeouts in nsglobalwindow.cpp with equialent nsrefptr
+major,normal,"Unable to restore window by clicking taskbar button after minimize  from fullscreen, Unable to restore normal window by F11 from fullscreen after minimizing from fullscreen","unable to restore window by clicking taskbar button after minimize from fullscreen, unable to restore normal window by f11 from fullscreen after minimizing from fullscreen"
+minor,normal,missing property-changed::accessible-name on inbox refresh in Thunderbird,missing property-changed::accessible-name on inbox refresh in thunderbird
+major,normal,New mozilla::RefCounted class conflicts with CycleCollector enum,new mozilla::refcounted class conflicts with cyclecollector enum
+minor,normal,dom/ipc tests are copied when tests are disabled,dom/ipc tests are copied when tests are disabled
+major,normal,add 'WebGLExtension' to webGLNotSupported,add 'webglextension' to webglnotsupported
+minor,normal,writes to non-existent location.* properties permitted across domains,writes to non-existent location.* properties permitted across domains
+minor,normal,Tab strip background becomes dark gray when window is narrow and https site is loaded,tab strip background becomes dark gray when window is narrow and https site is loaded
+minor,normal,remove zero-length copy of android_npapi.h,remove zero-length copy of android_npapi.h
+minor,normal,Implement js::NumberObject,implement js::numberobject
+major,normal,ots is stripping out GPOS/GSUB tables for Caflisch Script Pro,ots is stripping out gpos/gsub tables for caflisch script pro
+major,normal,"""make check"" and ""pymake check"" fail because build/'s own ""make check"" fails to find manifestparser","""make check"" and ""pymake check"" fail because build/'s own ""make check"" fails to find manifestparser"
+major,normal,Broken invalidation of mCachedUsage in nsDOMStoragePersistentDB,broken invalidation of mcachedusage in nsdomstoragepersistentdb
+minor,normal,warning C4099: 'nsCSSSelector' : type name first seen using 'struct' now seen using 'class',warning c4099: 'nscssselector' : type name first seen using 'struct' now seen using 'class'
+minor,normal,Remove jsword?,remove jsword?
+minor,normal,"bug389321-1.html: Use EventUtils sendChar() to send the char, not sendKey()","bug389321-1.html: use eventutils sendchar() to send the char, not sendkey()"
+minor,normal,transform property serialization doesn't normalize case,transform property serialization doesn't normalize case
+minor,normal,toSource: unnecessary sharp variables,tosource: unnecessary sharp variables
+minor,normal,All specifying wildcard that matches all simple netbiosnames in network.automatic-ntlm-auth.trusted-uris,all specifying wildcard that matches all simple netbiosnames in network.automatic-ntlm-auth.trusted-uris
+major,normal,"Remove ""a1""/""a2"" part from the Gecko/ version number in UA string","remove ""a1""/""a2"" part from the gecko/ version number in ua string"
+major,normal,"MOZ_ASSERT(cond, ""message"") doesn't work on MSVC due to a compiler bug","moz_assert(cond, ""message"") doesn't work on msvc due to a compiler bug"
+minor,normal,Fix bugs in the code for displaying a certificate's issuerUniqueID and subjectUniqueID,fix bugs in the code for displaying a certificate's issueruniqueid and subjectuniqueid
+minor,normal,B2G SMS: ctypes undefined error in systemlib.js in xpcshell tests for SMS,b2g sms: ctypes undefined error in systemlib.js in xpcshell tests for sms
+major,normal,"[Thunderbird] Adding more than one addressee, we don't create accessibles for the combobox entries starting from address 2","[thunderbird] adding more than one addressee, we don't create accessibles for the combobox entries starting from address 2"
+minor,normal,dom-level1 and dom-level2 Mochitests reports miss test url,dom-level1 and dom-level2 mochitests reports miss test url
+minor,normal,Fix bug 671591 landing problem,fix bug 671591 landing problem
+minor,normal,"Review NS_QuickSort() documentation and uses: Solaris, qsort, ...","review ns_quicksort() documentation and uses: solaris, qsort, ..."
+minor,normal,CSP code makes URIs out of strings out of URIs,csp code makes uris out of strings out of uris
+minor,normal,warning: ok is undefined in dom/base/WebApps.js,warning: ok is undefined in dom/base/webapps.js
+minor,normal,Remove JS_PROPERTY_TREE,remove js_property_tree
+minor,normal,"nsConverterOutputStream logs ""WARNING: Flush() lost data!"" at close if underlying stream is already closed","nsconverteroutputstream logs ""warning: flush() lost data!"" at close if underlying stream is already closed"
+minor,normal,layout/style/test/test_visited_reftests.html ran additional tests after finish() was called,layout/style/test/test_visited_reftests.html ran additional tests after finish() was called
+minor,normal,nsWindow::GetNonClientMargins() is using ::GetSystemMetrics(SM_CYFRAME) for both horizontal and vertical borders,nswindow::getnonclientmargins() is using ::getsystemmetrics(sm_cyframe) for both horizontal and vertical borders
+major,normal,"need to elaborate on ""setting up phone"" and how it relates to setting up an identity","need to elaborate on ""setting up phone"" and how it relates to setting up an identity"
+minor,normal,--disable-threadsafe actually enables threadsafe,--disable-threadsafe actually enables threadsafe
+minor,normal,Specifying multiple transforms loses precision in the translate part,specifying multiple transforms loses precision in the translate part
+minor,normal,Enum class replacement needs to have default zero-arg constructor,enum class replacement needs to have default zero-arg constructor
+minor,normal,[b2g-bluetooth] Fix wrong textwidth(tw=) value in Mode line,[b2g-bluetooth] fix wrong textwidth(tw=) value in mode line
+major,normal,"[AccessFu] In Jelly Bean, double-tapping to activate an item does not work in web content","[accessfu] in jelly bean, double-tapping to activate an item does not work in web content"
+major,normal,Valgrind on tbpl detects leak - 4 bytes are definitely lost (direct) with XPCConvert::JSData2Native on the stack,valgrind on tbpl detects leak - 4 bytes are definitely lost (direct) with xpcconvert::jsdata2native on the stack
+major,normal,Strange artefacts on some sites,strange artefacts on some sites
+major,normal,Rending Layout problems on Youtube,rending layout problems on youtube
+major,normal,Audio is very slow/delayed when capturing with video in one GetUserMedia call,audio is very slow/delayed when capturing with video in one getusermedia call
+minor,normal,"createElement(null) should work like createElement(""null"")","createelement(null) should work like createelement(""null"")"
+major,normal,Add proper console logs when app cache manifest load failes,add proper console logs when app cache manifest load failes
+minor,normal,nsFtpConnectionThread,nsftpconnectionthread
+minor,normal,<audio> (and <video>) stutters heavily under Remote Desktop connections,<audio> (and <video>) stutters heavily under remote desktop connections
+minor,normal,make handling of broken %-escapes in RFC2231/5987 encoding more draconian,make handling of broken %-escapes in rfc2231/5987 encoding more draconian
+major,normal,Scrollbar on popoups (created by javascript) disappeared after updating to v17.0.1,scrollbar on popoups (created by javascript) disappeared after updating to v17.0.1
+major,normal,Firefox should not override browser.display.screen_resolution,firefox should not override browser.display.screen_resolution
+major,normal,chrome calling content getters (page info -> forms) - at least java trouble,chrome calling content getters (page info -> forms) - at least java trouble
+major,normal,Address bar autocomplete omits many URLs,address bar autocomplete omits many urls
+major,normal,mAutoCompleteOnlyTyped not inited,mautocompleteonlytyped not inited
+major,normal,[Mac] Places is buggy in non browser windows,[mac] places is buggy in non browser windows
+major,normal,feeds failes rendering if the rss item doesn't have summary,feeds failes rendering if the rss item doesn't have summary
+major,normal,workaround bug 337492,workaround bug 337492
+minor,normal,Discrepancy in searchbar width between branch and trunk,discrepancy in searchbar width between branch and trunk
+major,normal,subscribe.xhtml shouldn't set the dir attribute on the body to the chrome direction,subscribe.xhtml shouldn't set the dir attribute on the body to the chrome direction
+minor,normal,Offer to re-add an autodiscovered engine if user removes it,offer to re-add an autodiscovered engine if user removes it
+minor,normal,Session restore dialog,session restore dialog
+major,normal,feeds show up empty,feeds show up empty
+major,normal,Reimplement text widget support for nsIAccessibleText/nsIAccessibleEditableText,reimplement text widget support for nsiaccessibletext/nsiaccessibleeditabletext
+major,normal,"Firefox emits focus event before ""window:activate"" event","firefox emits focus event before ""window:activate"" event"
+minor,normal,SessionStore timer loop,sessionstore timer loop
+minor,normal,[SessionStore] Minor code cleanup,[sessionstore] minor code cleanup
+minor,normal,"urlbar vertically expanded by work on bug 337427, yielding white lines above and below yellow area","urlbar vertically expanded by work on bug 337427, yielding white lines above and below yellow area"
+major,normal,RSS leaks windows and documents,rss leaks windows and documents
+major,normal,show only this frame is broken,show only this frame is broken
+minor,normal,session restore doesn't work if no homepage is specified,session restore doesn't work if no homepage is specified
+minor,normal,Message bar icon has too little breathing room on left in new pinstripe theme,message bar icon has too little breathing room on left in new pinstripe theme
+minor,normal,Buttons with Large Icons and Text too spread out,buttons with large icons and text too spread out
+major,normal,"Feed sniffing ignores content-disposition, displays ""attachment"" in the browser","feed sniffing ignores content-disposition, displays ""attachment"" in the browser"
+minor,normal,[SessionStore] Restored framesets occasionally get mangled,[sessionstore] restored framesets occasionally get mangled
+major,normal,Wrong calculating of offsetTop?,wrong calculating of offsettop?
+major,normal,"The ""Allow sites to set cookies"" setting does not ""stick"" between sessions","the ""allow sites to set cookies"" setting does not ""stick"" between sessions"
+major,normal,"Page window appears to be split in two parts. Actual page info is in a 20px wide window that is not expandible, main window is white and displays no content.","page window appears to be split in two parts. actual page info is in a 20px wide window that is not expandible, main window is white and displays no content."
+major,normal,Java script console shows numerous unresolved items. web pages are not complete.,java script console shows numerous unresolved items. web pages are not complete.
+minor,normal,possible leak in Safari profile migrator,possible leak in safari profile migrator
+major,normal,"[trunk][linux] Build process is broken while processing nsPSPrinters.cpp, missing nsIDeviceContextSpecPS.h ?","[trunk][linux] build process is broken while processing nspsprinters.cpp, missing nsidevicecontextspecps.h ?"
+major,normal,Confirmation page is not displayed,confirmation page is not displayed
+minor,normal,The Places window should remember the position of the middle bar,the places window should remember the position of the middle bar
+major,normal,unable to bookmark a microsummarized URI,unable to bookmark a microsummarized uri
+minor,normal,OpenSearch: plugin not added if description not in utf-8 encoding,opensearch: plugin not added if description not in utf-8 encoding
+major,normal,Customize of Navbar causes bookmarks on Bookmarks bar to disappear,customize of navbar causes bookmarks on bookmarks bar to disappear
+minor,normal,Bookmark title painted over overflow chevron,bookmark title painted over overflow chevron
+minor,normal,"remove all methods marked as ""deprecated""","remove all methods marked as ""deprecated"""
+minor,normal,remove /browser/components/safebrowsing/content/js/*,remove /browser/components/safebrowsing/content/js/*
+major,normal,FF2.0.0.4 / Venkman Extension 0.9.87 : CSS usage fails,ff2.0.0.4 / venkman extension 0.9.87 : css usage fails
+major,normal,content on linux that brings up the protocol-handling dialog can't be opened,content on linux that brings up the protocol-handling dialog can't be opened
+minor,normal,"[SessionStore] Make ""Restore Session"" button wider","[sessionstore] make ""restore session"" button wider"
+minor,normal,Right click menu,right click menu
+minor,normal,tab bar doesn't resume scrolling when moving off button and back on while holding mouse button,tab bar doesn't resume scrolling when moving off button and back on while holding mouse button
+minor,normal,Unnecessarily creating arrays using map in page info (should use forEach),unnecessarily creating arrays using map in page info (should use foreach)
+major,normal,Google Search News Button won't work with Leopard,google search news button won't work with leopard
+major,normal,Drag & Drop of Favicon from Location bar broken,drag & drop of favicon from location bar broken
+major,normal,Add-bookmark panel does not take focus the first time I press Cmd+D,add-bookmark panel does not take focus the first time i press cmd+d
+minor,normal,i cannot use left ctrl for discuz forum keyboard shortcut,i cannot use left ctrl for discuz forum keyboard shortcut
+major,normal,Calling PlacesCommandHook.showPlacesOrganizer with a place: URI doesn't load the URI,calling placescommandhook.showplacesorganizer with a place: uri doesn't load the uri
+minor,normal,"""Block Images from xyz.com"" access key is chosen poorly","""block images from xyz.com"" access key is chosen poorly"
+major,normal,Clearing history using 'Clear Private Data' doesn't work,clearing history using 'clear private data' doesn't work
+minor,normal,Search for a non-English term in the URL don't match,search for a non-english term in the url don't match
+major,normal,Locking homepage buttons to disable them is broken (again),locking homepage buttons to disable them is broken (again)
+minor,normal,Duplicate entries to add same search engine,duplicate entries to add same search engine
+major,normal,Cannot drag and drop folders / items in Places Organizer,cannot drag and drop folders / items in places organizer
+major,normal,Organize > Move bookmark to Toolbar Folder results in misplaced bookmark,organize > move bookmark to toolbar folder results in misplaced bookmark
+major,normal,Fix a couple instances of aaa:labelledby usage for accessibility.,fix a couple instances of aaa:labelledby usage for accessibility.
+major,normal,Bookmark Toolbar Folder fails to refresh,bookmark toolbar folder fails to refresh
+major,normal,pishing allert not shown if pishing page is showed in a frame,pishing allert not shown if pishing page is showed in a frame
+minor,normal,emptyText is not faint in the edit-bookmark panel,emptytext is not faint in the edit-bookmark panel
+minor,normal,Favicons sit too low (appear sunken) on unfocused tabs,favicons sit too low (appear sunken) on unfocused tabs
+major,normal,continuous creation of saved bookmark search generate wrong search,continuous creation of saved bookmark search generate wrong search
+minor,normal,"Places:When Drop a Bookmark Item or Folder in Liblary window,the Liblary window  flickers two or tree times.","places:when drop a bookmark item or folder in liblary window,the liblary window flickers two or tree times."
+minor,normal,back button doesn't work only in my gmail,back button doesn't work only in my gmail
+major,normal,Patch to 428843 causes the multiple tabs open warning on exit when no tabs are open,patch to 428843 causes the multiple tabs open warning on exit when no tabs are open
+major,normal,"When checking my mail in my inbox on YouTube, I try to click my mail to see the message/drop down","when checking my mail in my inbox on youtube, i try to click my mail to see the message/drop down"
+major,normal,Firefox 3.0pre crashes with auto completion for tagged bookmark,firefox 3.0pre crashes with auto completion for tagged bookmark
+minor,normal,Installer sets Firefox 3 as default browser and there's no silent unattend switch.,installer sets firefox 3 as default browser and there's no silent unattend switch.
+major,normal,Live bookmarks load way too agressive (lock up browser),live bookmarks load way too agressive (lock up browser)
+major,normal,Can not print with Canon i560 cups drivers,can not print with canon i560 cups drivers
+major,normal,Loading URL by pressing ENTER on already present URL in location bar doesn't maintain URL encoding,loading url by pressing enter on already present url in location bar doesn't maintain url encoding
+minor,normal,Session restore: click restore twice--it reloads all tabs twice,session restore: click restore twice--it reloads all tabs twice
+major,normal,browser/locales Makefile refers to bookmarks.inc which does not exist for en-GB - build failure,browser/locales makefile refers to bookmarks.inc which does not exist for en-gb - build failure
+minor,normal,Hitting Escape in bookmark properties saves changes,hitting escape in bookmark properties saves changes
+minor,normal,"Update ""can't package this"" message for the libxul world","update ""can't package this"" message for the libxul world"
+minor,normal,Bookmark Contextual Dialog: double click on twisty renames selected folder,bookmark contextual dialog: double click on twisty renames selected folder
+minor,normal,generalNotCached is not used nowhere,generalnotcached is not used nowhere
+major,normal,"Regression: New ""New Tab""-buttons lost all of their drop-zone features that were introduced in Firefox 1.5","regression: new ""new tab""-buttons lost all of their drop-zone features that were introduced in firefox 1.5"
+minor,normal,Bookmarks sidebar context menu items gets disabled after loading bookmark on the backround,bookmarks sidebar context menu items gets disabled after loading bookmark on the backround
+major,normal,Places context menu is not correctly updated on entries,places context menu is not correctly updated on entries
+major,normal,"Windows' ""Don't Index"" bit set on download files","windows' ""don't index"" bit set on download files"
+major,normal,Why double temp file during download?,why double temp file during download?
+major,normal,Entering Private Browsing mode prohibits keyboard focus on URL location bar,entering private browsing mode prohibits keyboard focus on url location bar
+minor,normal,remove effectively-dead code that sets the host in the status bar's security button,remove effectively-dead code that sets the host in the status bar's security button
+minor,normal,"""Pause"" should change to ""Play"" in the context menu when the end of a video is reached","""pause"" should change to ""play"" in the context menu when the end of a video is reached"
+minor,normal,"<test_placesTxn.js>, debug build: ""Exception / NS_ERROR_NOT_AVAILABLE / nsIFeedProcessor.onStartRequest / nsLivemarkService.js / LLL_onStartRequest""","<test_placestxn.js>, debug build: ""exception / ns_error_not_available / nsifeedprocessor.onstartrequest / nslivemarkservice.js / lll_onstartrequest"""
+minor,normal,address bar is not focused after new tab command in fullscreen,address bar is not focused after new tab command in fullscreen
+major,normal,Unable to tag a bookmark through the star panel,unable to tag a bookmark through the star panel
+major,normal,"AIX Compilation error for 3.6a1pre source mozilla/media/liboggplay/src/liboggplay/oggplay.c"", line 816.49: 1506-022 (S) ""frame_sem"" is not a member of ""struct {...}""","aix compilation error for 3.6a1pre source mozilla/media/liboggplay/src/liboggplay/oggplay.c"", line 816.49: 1506-022 (s) ""frame_sem"" is not a member of ""struct {...}"""
+major,normal,WSJ.com does not show login name or interactive content on right side of page,wsj.com does not show login name or interactive content on right side of page
+minor,normal,page style menu should follow the media query spec more closely,page style menu should follow the media query spec more closely
+major,normal,Flaws in download cancellation checks when switching the private browsing mode,flaws in download cancellation checks when switching the private browsing mode
+major,normal,3.6 RC2 - Move networks video player never loads for http://lives-des.esmas.com/player/entretenimiento.html,3.6 rc2 - move networks video player never loads for http://lives-des.esmas.com/player/entretenimiento.html
+minor,normal,Improve outermost <svg:title> tooltip behavior (and <svg:desc> also?),improve outermost <svg:title> tooltip behavior (and <svg:desc> also?)
+minor,normal,Tab dragging in Scroll can not move freely from Left to Right,tab dragging in scroll can not move freely from left to right
+major,normal,"When uploading files, I can't select the file I want.","when uploading files, i can't select the file i want."
+major,normal,Livemark update stuck in 'loading...',livemark update stuck in 'loading...'
+major,normal,all combinations with AltGr doesn´t function since update,all combinations with altgr doesn´t function since update
+major,normal,SSL invalid certificate unstrusted connection exception dialog not showing,ssl invalid certificate unstrusted connection exception dialog not showing
+major,normal,No preference pane on 3.7a5pre,no preference pane on 3.7a5pre
+major,normal,WOFF files containing CFF outlines don't render in OSX,woff files containing cff outlines don't render in osx
+major,normal,TabCandy arbitrarily creates new groups,tabcandy arbitrarily creates new groups
+major,normal,"""Forget about this site"" from Library > History doesn't work properly.","""forget about this site"" from library > history doesn't work properly."
+major,normal,Changes in extensions directory break globals initialization,changes in extensions directory break globals initialization
+major,normal,Synchronous AJAX calls cause entire browser to freeze until call completes,synchronous ajax calls cause entire browser to freeze until call completes
+minor,normal,cursor over the form's error popup let you think you can select text,cursor over the form's error popup let you think you can select text
+major,normal,Switch to Tab problems during / after Private Browsing mode,switch to tab problems during / after private browsing mode
+major,normal,Current session data is lost upon browser restart if the option to clear browsing history upon shutdown is set (again),current session data is lost upon browser restart if the option to clear browsing history upon shutdown is set (again)
+minor,normal,Automatic updates not working,automatic updates not working
+minor,normal,"Remove/disable ""Shortcut in Quick Launch bar"" when installing on Windows 7","remove/disable ""shortcut in quick launch bar"" when installing on windows 7"
+major,normal,Cannot filter search for NET events in the Web console,cannot filter search for net events in the web console
+major,normal,"Mac OS X ""Open with..."" horked","mac os x ""open with..."" horked"
+minor,normal,Cant write url when url/awesome/location bar is hidden while opening new tab,cant write url when url/awesome/location bar is hidden while opening new tab
+major,normal,Tabs change groups in panorama after Firefox restarted,tabs change groups in panorama after firefox restarted
+minor,normal,"Cannot move (drag, copy, or cut) live bookmarks that have no site location","cannot move (drag, copy, or cut) live bookmarks that have no site location"
+minor,normal,Web Console use of tab for command line completion is inconsistent,web console use of tab for command line completion is inconsistent
+major,normal,"After close Add-ons Manager, tab should go back to recent use tab.( recent use tab should be selected)","after close add-ons manager, tab should go back to recent use tab.( recent use tab should be selected)"
+major,normal,Numerous problems with skype addon,numerous problems with skype addon
+major,normal,sessions not restored if some tabs deselected in sessionrestore list,sessions not restored if some tabs deselected in sessionrestore list
+major,normal,Additional descriptive text for Help > About $PRODUCTNAME in Aurora and Nightly,additional descriptive text for help > about $productname in aurora and nightly
+minor,normal,[New Tab Page] Sync the new tab page preferences,[new tab page] sync the new tab page preferences
+minor,normal,"[New Tab Page] includes thumbnail for ""Problem loading page"" error page","[new tab page] includes thumbnail for ""problem loading page"" error page"
+minor,normal,right-click menu refers to 'video' even when the content is an audio stream,right-click menu refers to 'video' even when the content is an audio stream
+major,normal,Location bar suggest sth from bookmarks even if all settings are disabled for autofilling in options,location bar suggest sth from bookmarks even if all settings are disabled for autofilling in options
+minor,normal,sidebar opacity managed in code.,sidebar opacity managed in code.
+minor,normal,The filtering textbox expands when entering a string,the filtering textbox expands when entering a string
+minor,normal,_isCmdLineEmpty should not clobber window.arguments[0],_iscmdlineempty should not clobber window.arguments[0]
+major,normal,"If I pave-over install Nightly while Nightly is running twice or more in a row, then nightly will always order a restart on every launch or uninstall","if i pave-over install nightly while nightly is running twice or more in a row, then nightly will always order a restart on every launch or uninstall"
+minor,normal,No noise added to completion request in some circumstances,no noise added to completion request in some circumstances
+major,normal,Previous session is restored in Private Browsing window,previous session is restored in private browsing window
+major,normal,"@SuppressWarnings(""unused"") does not suppress ""unused import"" warning","@suppresswarnings(""unused"") does not suppress ""unused import"" warning"
+major,normal,CCE in ResolvedAnnotation,cce in resolvedannotation
+major,normal,IAE in Signature.createCharArrayTypeSignature,iae in signature.createchararraytypesignature
+major,normal,CorrectionMarkerResolutionGenerator his inconsistent hasResolutions and getResolutions for read-only files,correctionmarkerresolutiongenerator his inconsistent hasresolutions and getresolutions for read-only files
+minor,normal,Incorrect Help Information,incorrect help information
+major,normal,Attempt to import a named method-scoped class when using auto-complete,attempt to import a named method-scoped class when using auto-complete
+minor,normal,[refactoring] Delete subpackages of default package should not be available,[refactoring] delete subpackages of default package should not be available
+minor,normal,"clean up: a dirty CU remains dirty, a clean CU is saved after the clean up","clean up: a dirty cu remains dirty, a clean cu is saved after the clean up"
+major,normal,JDT Core performance degression for JDT Text's activate Java editor peformance test,jdt core performance degression for jdt text's activate java editor peformance test
+minor,normal,Hitting Ctrl+shift+B when the debugger hit a breakpoint does not remove the breakpoint,hitting ctrl+shift+b when the debugger hit a breakpoint does not remove the breakpoint
+minor,normal,"Java Code Template ""Overriding methods"" used inconsistently","java code template ""overriding methods"" used inconsistently"
+major,normal,"[CommonNavigator][Java] Patch for Link with editor, Filters","[commonnavigator][java] patch for link with editor, filters"
+major,normal,instanceof accepts primitive type as left-hand-side,instanceof accepts primitive type as left-hand-side
+major,normal,Disable All and Enable All buttons on factory path dialog have no affect,disable all and enable all buttons on factory path dialog have no affect
+major,normal,[content assist] Camel Case + insert common prefix badly broken,[content assist] camel case + insert common prefix badly broken
+minor,normal,Inline binary method should fail with a more precise message,inline binary method should fail with a more precise message
+major,normal,[CommonNavigator][Java] JavaNavigatorContentProvider should return IWorkspaceRoot as parent,[commonnavigator][java] javanavigatorcontentprovider should return iworkspaceroot as parent
+major,normal,[junit] Rerun failed first does not work with JUnit 4,[junit] rerun failed first does not work with junit 4
+major,normal,[junit] NPE when opening history menu after removing launch configuration,[junit] npe when opening history menu after removing launch configuration
+major,normal,[misx] 'Update conflicts' dialog appears on save - save no longer possible,[misx] 'update conflicts' dialog appears on save - save no longer possible
+major,normal,Adding library fails when contributing 2 VMs,adding library fails when contributing 2 vms
+major,normal,DisplayView registers Ctrl+Space globally,displayview registers ctrl+space globally
+major,normal,[clean up] Remove block changes semantic of if-then-else,[clean up] remove block changes semantic of if-then-else
+minor,normal,Problem with multiples JREs,problem with multiples jres
+major,normal,[build path] Can't edit filters on project without separate src folder,[build path] can't edit filters on project without separate src folder
+minor,normal,[content assist] Inline style-sheet,[content assist] inline style-sheet
+major,normal,Enum-valued annotation element handles non-enum constant badly,enum-valued annotation element handles non-enum constant badly
+minor,normal,"""Add Import"" reports ""No type '$missing$' found"" in status bar","""add import"" reports ""no type '$missing$' found"" in status bar"
+major,normal,Clean up takes wrong profile,clean up takes wrong profile
+major,normal,Open Type opens type that does not exist,open type opens type that does not exist
+minor,normal,static fields from package classes wrong quick-fix'ed,static fields from package classes wrong quick-fix'ed
+major,normal,NPE SourceLookupPanel  add external archive,npe sourcelookuppanel add external archive
+major,normal,JDT fails to compile legal Java source files,jdt fails to compile legal java source files
+major,normal,From some point in time Eclopse crashes on code completion,from some point in time eclopse crashes on code completion
+minor,normal,Clean up requires two passes to add 'final',clean up requires two passes to add 'final'
+major,normal,Java Editor Disconnecting Debug Session,java editor disconnecting debug session
+major,normal,[open type] sort prefix matches before camel case matches,[open type] sort prefix matches before camel case matches
+major,normal,Cannot add Exception breakpoint for type name that does not inclue 'Exception',cannot add exception breakpoint for type name that does not inclue 'exception'
+minor,normal,Rename popup: Alt should not commit during move,rename popup: alt should not commit during move
+major,normal,Junit4 tests for abstract testcase won't run,junit4 tests for abstract testcase won't run
+major,normal,Livelock in OverflowingLRUCache.privateRemoveEntry,livelock in overflowinglrucache.privateremoveentry
+major,normal,IAE in ASTConverter for invalid source range,iae in astconverter for invalid source range
+minor,normal,Hyperlink modifiers for 'Java Property Key' should be the same in all editors,hyperlink modifiers for 'java property key' should be the same in all editors
+major,normal,(auto!)-sort can create sources which do not compile,(auto!)-sort can create sources which do not compile
+major,normal,introduce parameter object introduces stack overflow on recursions,introduce parameter object introduces stack overflow on recursions
+minor,normal,"""Change access to static"" quickfix doesn't work beyond immediate field.","""change access to static"" quickfix doesn't work beyond immediate field."
+minor,normal,In-place rename preview shown inconsistently,in-place rename preview shown inconsistently
+minor,normal,Formatter adds extra space before expanded numerical entity,formatter adds extra space before expanded numerical entity
+major,normal,Time out on initializing java plugin,time out on initializing java plugin
+major,normal,Preferences listeners are not removed while shutting down JavaModelManager,preferences listeners are not removed while shutting down javamodelmanager
+minor,normal,Dragging items in the outline behaves strangely,dragging items in the outline behaves strangely
+minor,normal,code complete on instanceof selects the instanceof template over the instanceof keyword,code complete on instanceof selects the instanceof template over the instanceof keyword
+major,normal,[clean up] convert for loops remove local,[clean up] convert for loops remove local
+major,normal,Search for references to method finds wrong interface call,search for references to method finds wrong interface call
+major,normal,AST has wrong source range after parameter with array-valued annotation,ast has wrong source range after parameter with array-valued annotation
+minor,normal,stack overflow when press ctrl+space,stack overflow when press ctrl+space
+minor,normal,[batch][compiler][options] the documentation for specialParamHiding needs improvement,[batch][compiler][options] the documentation for specialparamhiding needs improvement
+minor,normal,Bad syntax error report on string literals containing escapes,bad syntax error report on string literals containing escapes
+major,normal,Disappearing and invisible markers,disappearing and invisible markers
+major,normal,[content assist] Colored labels ignores background color,[content assist] colored labels ignores background color
+major,normal,AbstractAnnotationHover leaks references to quick fix ASTs,abstractannotationhover leaks references to quick fix asts
+major,normal,EmptyStackException from RefactoringHistoryService,emptystackexception from refactoringhistoryservice
+minor,normal,Template name contains invalid characters,template name contains invalid characters
+minor,normal,[bidi] processing glitch in CodeTemplateContextType,[bidi] processing glitch in codetemplatecontexttype
+minor,normal,AFE when extracting constant in Enum constant body,afe when extracting constant in enum constant body
+major,normal,"Logical Structure in Variables view shows ""Exception occurred"" for HashMap","logical structure in variables view shows ""exception occurred"" for hashmap"
+major,normal,[content assist] Selected proposal kinds not restored,[content assist] selected proposal kinds not restored
+major,normal,Deleting package from the package explorer happens in the UI thread,deleting package from the package explorer happens in the ui thread
+major,normal,[clean up] invalid thread access if clean up without wizard,[clean up] invalid thread access if clean up without wizard
+minor,normal,Cannot delete an unsaved file in eclipse 3.4,cannot delete an unsaved file in eclipse 3.4
+minor,normal,[package explorer] Assign Working Sets dialog should preserve check box setting,[package explorer] assign working sets dialog should preserve check box setting
+major,normal,[content assist] Broken for anonymous type proposals if there are chars after the caret,[content assist] broken for anonymous type proposals if there are chars after the caret
+minor,normal,ClassFileReader.getModifiers() answers funny bits,classfilereader.getmodifiers() answers funny bits
+major,normal,[Extract Superclass] IOOBE extracting superclass,[extract superclass] ioobe extracting superclass
+major,normal,[formatter] Never join lines preferences makes the formatter unstable in certain circumstances,[formatter] never join lines preferences makes the formatter unstable in certain circumstances
+major,normal,Creating type hierarchy failed when pressing F4,creating type hierarchy failed when pressing f4
+major,normal,Error on use generic interface in abstract super class,error on use generic interface in abstract super class
+minor,normal,'Scrapbook Page' wizard icons does not have the + sign,'scrapbook page' wizard icons does not have the + sign
+minor,normal,'Add JRE' wizard does not honour dialog font size,'add jre' wizard does not honour dialog font size
+minor,normal,Compiler Errors/Warnings preference page doesn't resize well,compiler errors/warnings preference page doesn't resize well
+minor,normal,Unresolved import in superclass causes 'Cannot reduce the visibility of the inherited method' in subclass,unresolved import in superclass causes 'cannot reduce the visibility of the inherited method' in subclass
+minor,normal,Task descriptions always have a space after the tag,task descriptions always have a space after the tag
+minor,normal,Generated equals() invalid if there's an 'Object' class in scope,generated equals() invalid if there's an 'object' class in scope
+major,normal,Exception occurred during compilation unit conversion:,exception occurred during compilation unit conversion:
+minor,normal,IType#getKey() does not work for unresolved local ITypes,itype#getkey() does not work for unresolved local itypes
+minor,normal,Encapsulate Field quickfix generate getter and setter in the wrong order,encapsulate field quickfix generate getter and setter in the wrong order
+major,normal,[breadcrumb] BreadcrumbItems not disposed when editor closed,[breadcrumb] breadcrumbitems not disposed when editor closed
+minor,normal,'Open Implementation' should work for private methods seamlessly,'open implementation' should work for private methods seamlessly
+minor,normal,"Java formatter, Blank Lines tab, only 1st line indented when multiple lines is set","java formatter, blank lines tab, only 1st line indented when multiple lines is set"
+minor,normal,Backport: [jar exporter] Cannot export JAR to a project folder of a project outside the workspace,backport: [jar exporter] cannot export jar to a project folder of a project outside the workspace
+major,normal,Feature org.eclipse.jdt dropped in version number,feature org.eclipse.jdt dropped in version number
+minor,normal,Javadoc reference to constructor does not work without parameter list,javadoc reference to constructor does not work without parameter list
+major,normal,Wrong ordering of elements in WorkingSetModel.fAllWorkingSets,wrong ordering of elements in workingsetmodel.fallworkingsets
+major,normal,"Tons of ""Widget is disposed"" errors from CVSHistoryPage$1.run","tons of ""widget is disposed"" errors from cvshistorypage$1.run"
+minor,normal,Add JUnit tests for Cheatsheet command support,add junit tests for cheatsheet command support
+major,normal,[Markers] Unnecessary updating of Problems view,[markers] unnecessary updating of problems view
+minor,normal,"nag-screen ""multiple errors have occured""","nag-screen ""multiple errors have occured"""
+major,normal,"[field assist] does not work for characters that need AltGr, Ctrl+Alt or Strg+Alt","[field assist] does not work for characters that need altgr, ctrl+alt or strg+alt"
+major,normal,"Focus stays in editor, but view is activated","focus stays in editor, but view is activated"
+major,normal,[Common Navigator] Add intercept not implemented,[common navigator] add intercept not implemented
+minor,normal,"Odd that binary resources searched when, e.g. * used as file pattern","odd that binary resources searched when, e.g. * used as file pattern"
+major,normal,[Viewers] API: need to add methods to StructuredViewer to support ViewerComparator,[viewers] api: need to add methods to structuredviewer to support viewercomparator
+major,normal,Combo on Mac incorrectly sends KeyDown event before Traverse when arrow up/down keys used,combo on mac incorrectly sends keydown event before traverse when arrow up/down keys used
+major,normal,Can't browse for files when creating linked resources,can't browse for files when creating linked resources
+minor,normal,"Mnemonic conflict on ""Common"" Launch Configuration tab","mnemonic conflict on ""common"" launch configuration tab"
+minor,normal,[Progress] Little text centred in a big view,[progress] little text centred in a big view
+minor,normal,"""Apply Patch"" doesn't work for older repository providers","""apply patch"" doesn't work for older repository providers"
+minor,normal,[CheatSheet] User can get stuck by skipping tasks in a choice group,[cheatsheet] user can get stuck by skipping tasks in a choice group
+major,normal,Project changes don't appear in Sync view,project changes don't appear in sync view
+major,normal,Default update policy is always USER-EXCLUDE,default update policy is always user-exclude
+major,normal,Changes to MultiPageEditorPart causing endless loop,changes to multipageeditorpart causing endless loop
+major,normal,[CommonNavigator] Add group id or associatedExtensionId to commonWizard,[commonnavigator] add group id or associatedextensionid to commonwizard
+major,normal,Error details always disabled,error details always disabled
+major,normal,[rulers] annotate hover shows CSS when Browser widget not available,[rulers] annotate hover shows css when browser widget not available
+major,normal,NavigatorSaveablesServices NPEs on shutdown,navigatorsaveablesservices npes on shutdown
+minor,normal,console: current console combo uses CHECK instead of RADIO style buttons,console: current console combo uses check instead of radio style buttons
+minor,normal,Editing a string variable discards last entered character,editing a string variable discards last entered character
+major,normal,Invalid entry in build.properties file,invalid entry in build.properties file
+minor,normal,NPE in ProcessConsole$InputReadJob,npe in processconsole$inputreadjob
+major,normal,Eclipse does not ask to save dirty editors before running,eclipse does not ask to save dirty editors before running
+major,normal,"Bug #128644 - It's still there, sorry.","bug #128644 - it's still there, sorry."
+major,normal,Open properties via editor causes IllegalAccessException,open properties via editor causes illegalaccessexception
+major,normal,Browser auto-detect should check for XULRunner first,browser auto-detect should check for xulrunner first
+major,normal,[KeyBindings] SelectAll don't work in Swing widgets in dialogs,[keybindings] selectall don't work in swing widgets in dialogs
+major,normal,NPE in RCPTestSuite,npe in rcptestsuite
+minor,normal,[CheatSheet] Warning generated when parsing command element with start and end tags defined,[cheatsheet] warning generated when parsing command element with start and end tags defined
+minor,normal,"Macintosh only: values in some text fields of launch configuration dialog are slightly shifted, obscuring first character","macintosh only: values in some text fields of launch configuration dialog are slightly shifted, obscuring first character"
+major,normal,CCE In ModifyWorkingSetDelegate,cce in modifyworkingsetdelegate
+minor,normal,[JFace] GridLayoutFactory lacks method to set margins individually,[jface] gridlayoutfactory lacks method to set margins individually
+major,normal,[Decorators] DecorationScheduler hangs on to listeners for too long,[decorators] decorationscheduler hangs on to listeners for too long
+major,normal,"[views] Open ""detached"" view in another perspective craches UI","[views] open ""detached"" view in another perspective craches ui"
+major,normal,Notification of changes does not always work with nested projects,notification of changes does not always work with nested projects
+major,normal,Tree items shifted to the left when collapsing,tree items shifted to the left when collapsing
+minor,normal,InternalBuilder should initialize static buildManager in ctor,internalbuilder should initialize static buildmanager in ctor
+major,normal,Increasingly poor performance adding Annotations to text,increasingly poor performance adding annotations to text
+minor,normal,Resize editor: AbstractRulerColumn paints not correctly,resize editor: abstractrulercolumn paints not correctly
+major,normal,"[Viewers] NullPointerException on AbstractTreeViewer.remove(path, index)","[viewers] nullpointerexception on abstracttreeviewer.remove(path, index)"
+minor,normal,History view should leave the link button enabled when the view is pinned,history view should leave the link button enabled when the view is pinned
+minor,normal,"Suggest ""taskGroup"" elements with attribute kind=""choice"" that have only one child should produce no warning or error","suggest ""taskgroup"" elements with attribute kind=""choice"" that have only one child should produce no warning or error"
+minor,normal,[Console] Select all keyboard shortcut marked incorrectly in context menu,[console] select all keyboard shortcut marked incorrectly in context menu
+major,normal,NPE in TextConsoleViewer.handleDispose,npe in textconsoleviewer.handledispose
+minor,normal,uncaught NPE in FilteredResourcesSelectionDialog,uncaught npe in filteredresourcesselectiondialog
+major,normal,[logical structures] Stepping with logical structure expanded results in blank labels,[logical structures] stepping with logical structure expanded results in blank labels
+major,normal,NavigatorSaveablesServices NPEs on shutdown,navigatorsaveablesservices npes on shutdown
+major,normal,Patch file misses changes without network connection during patch creation without indication,patch file misses changes without network connection during patch creation without indication
+minor,normal,"Missing repaint if new appearance ""3.3 Presentation (Experimantal)"" is used","missing repaint if new appearance ""3.3 presentation (experimantal)"" is used"
+major,normal,[DND] Stops working by simply adding an EraseItem Listener in Tree,[dnd] stops working by simply adding an eraseitem listener in tree
+major,normal,ColorsAndFonts test cannot check against the default font,colorsandfonts test cannot check against the default font
+major,normal,contributed marker resolutions not working properly,contributed marker resolutions not working properly
+major,normal,backreference syntax documented incorrectly,backreference syntax documented incorrectly
+minor,normal,unused import,unused import
+major,normal,RetargetAction should not update upon text selection change,retargetaction should not update upon text selection change
+minor,normal,3.3 presentation: Change state on implicit maximise/restore,3.3 presentation: change state on implicit maximise/restore
+major,normal,popups close on resize,popups close on resize
+major,normal,Shell.getSize is wrong for non-decorated shells,shell.getsize is wrong for non-decorated shells
+major,normal,ActionContributionItem should show accelerator text even if accelerator cannot be parsed,actioncontributionitem should show accelerator text even if accelerator cannot be parsed
+major,normal,Tree Viewer Collapse Extremely Slow on Vista,tree viewer collapse extremely slow on vista
+major,normal,Trees flicker when focus changes,trees flicker when focus changes
+minor,normal,"Window Systems dialog should offer ""wpf""","window systems dialog should offer ""wpf"""
+minor,normal,Synchronize view sometimes goes deafult color when ctrl adding files,synchronize view sometimes goes deafult color when ctrl adding files
+major,normal,RCP Custom layout causes NPE on startup in 3.3M6,rcp custom layout causes npe on startup in 3.3m6
+major,normal,NPE Show In->History View on class file,npe show in->history view on class file
+minor,normal,Layouting and mnemonic issues in new Replace dialog,layouting and mnemonic issues in new replace dialog
+minor,normal,NPE debugging ResourceDelta,npe debugging resourcedelta
+major,normal,Toolbar lays out twice,toolbar lays out twice
+minor,normal,Debug Core should use EMPTY_STRING constant,debug core should use empty_string constant
+minor,normal,Java project from Ant wizard needs changes to label casing,java project from ant wizard needs changes to label casing
+minor,normal,[History View] Menu entries for viewers unchecked while viewers are visible,[history view] menu entries for viewers unchecked while viewers are visible
+major,normal,Eclipse process halted when interacting with tree.,eclipse process halted when interacting with tree.
+minor,normal,Eclipse source build has dos style line endings for unix build script.,eclipse source build has dos style line endings for unix build script.
+major,normal,IllegalArgumentException occurs when adding elements to TreeViewer,illegalargumentexception occurs when adding elements to treeviewer
+major,normal,"While loading class SelectedResourceManager, thread timed out waiting","while loading class selectedresourcemanager, thread timed out waiting"
+minor,normal,Detached eclipse windows may render outside desktop,detached eclipse windows may render outside desktop
+major,normal,[launching] error deleting launch configurations,[launching] error deleting launch configurations
+major,normal,MarkerViewUtil.showMarker() swallows stack trace,markerviewutil.showmarker() swallows stack trace
+major,normal,'Marker id 2 not found' in log after Select All in Java Editor with warnings,'marker id 2 not found' in log after select all in java editor with warnings
+major,normal,Common navigator implements extension visiblity filtering inefficiently,common navigator implements extension visiblity filtering inefficiently
+major,normal,[hovering] mouse click swallowed by enriched hover,[hovering] mouse click swallowed by enriched hover
+minor,normal,[History View] Inappropriate selection handling in the TableViewerAction,[history view] inappropriate selection handling in the tablevieweraction
+minor,normal,Team Sync Update behaves unlike Team Update,team sync update behaves unlike team update
+major,normal,PartSite does not isolate the effects of all services it gives out,partsite does not isolate the effects of all services it gives out
+major,normal,Columns in markers view are very small,columns in markers view are very small
+major,normal,RCP: null pointer referenced is not caught when adding an action/item to menu in org.eclipse.jface.action.ContributionManager,rcp: null pointer referenced is not caught when adding an action/item to menu in org.eclipse.jface.action.contributionmanager
+major,normal,ToolTip fails to accept mouse down event in Ganymede,tooltip fails to accept mouse down event in ganymede
+minor,normal,[CVS UI][SSH2] KeyboardInteractiveDialog should repect the argument 'echo',[cvs ui][ssh2] keyboardinteractivedialog should repect the argument 'echo'
+major,normal,[Perspectives] Fast view on startup causes view ref count to be 2 instead of 1,[perspectives] fast view on startup causes view ref count to be 2 instead of 1
+major,normal,"cvs, extssh, checkout dies with msg: Error: Unknown response received from cvs server","cvs, extssh, checkout dies with msg: error: unknown response received from cvs server"
+major,normal,Wrong patch is applied,wrong patch is applied
+major,normal,[Common Navigator] View menu items need accelerator keys,[common navigator] view menu items need accelerator keys
+minor,normal,Copyright update for 3.4,copyright update for 3.4
+major,normal,[Tabbed Properties] Tab selection sometimes flickers,[tabbed properties] tab selection sometimes flickers
+major,normal,"[Webapp] Infocenter problems with locales, bereadcrumbs and failre to read pages","[webapp] infocenter problems with locales, bereadcrumbs and failre to read pages"
+minor,normal,[DataBinding] UnmodifiableObservableValue should delegate the isStale() method to its wrapped value.,[databinding] unmodifiableobservablevalue should delegate the isstale() method to its wrapped value.
+major,normal,NPE in org.eclipse.ui.internal.activities.Identifer prevents menu contributions from showing up,npe in org.eclipse.ui.internal.activities.identifer prevents menu contributions from showing up
+major,normal,Eclipse process continues to run in background after shutdown,eclipse process continues to run in background after shutdown
+minor,normal,Ganymede UI refresh a lot slower than Europa,ganymede ui refresh a lot slower than europa
+minor,normal,[Wizards] StackOverflowError in WizardsRegistryReader,[wizards] stackoverflowerror in wizardsregistryreader
+minor,normal,PluginDropAdapter does not accept multiple actions in an extension,plugindropadapter does not accept multiple actions in an extension
+major,normal,I/O Exception when searching in remote InfoCenter,i/o exception when searching in remote infocenter
+minor,normal,'Builders' property page should remember it has warned the user,'builders' property page should remember it has warned the user
+major,normal,cheese around icons (no transparency),cheese around icons (no transparency)
+major,normal,Generated online help pages display ltr for Bidi,generated online help pages display ltr for bidi
+major,normal,"org.eclipse.swt.program.Program.launch() can't open the file with "":"" character in name.","org.eclipse.swt.program.program.launch() can't open the file with "":"" character in name."
+minor,normal,Retargetable debug actions do not enable when an adapter is first loaded.,retargetable debug actions do not enable when an adapter is first loaded.
+minor,normal,Project Explorer Link with Editor tooltip verbose and truncated,project explorer link with editor tooltip verbose and truncated
+major,normal,Project Explorer - Go Into won't enable,project explorer - go into won't enable
+major,normal,It looks like PreviewPatchPage2 leaks a FormToolkit,it looks like previewpatchpage2 leaks a formtoolkit
+major,normal,Compiler error on BindingManagerTest on I20090217-2200,compiler error on bindingmanagertest on i20090217-2200
+major,normal,SimpleListProperty should copy in getList(),simplelistproperty should copy in getlist()
+major,normal,Device#loadFont() not implemented,device#loadfont() not implemented
+major,normal,Linux - Plug-in detail & configuration detail buttons don't work in Eclipse About window,linux - plug-in detail & configuration detail buttons don't work in eclipse about window
+major,normal,No longer able to create a WorkbenchLabelProvider in a non-UI thread.,no longer able to create a workbenchlabelprovider in a non-ui thread.
+major,normal,"SafeRunnnableDialg shows only ""Reason"" as message.","saferunnnabledialg shows only ""reason"" as message."
+major,normal,Incremental build before autobuild shouldn't return immediately,incremental build before autobuild shouldn't return immediately
+major,normal,[DateTime] ignores User's keyboard input,[datetime] ignores user's keyboard input
+major,normal,NPE in Accessible#removeAccessibleListener() if called from dispose listener,npe in accessible#removeaccessiblelistener() if called from dispose listener
+major,normal,[compare] Test and fix Save when compare editor and Java editor are open,[compare] test and fix save when compare editor and java editor are open
+major,normal,extended popup menu item with <visibleWhen> attribute will disappear when right click multiple times.,extended popup menu item with <visiblewhen> attribute will disappear when right click multiple times.
+major,normal,Cocoa: Menus completely gray after drag-and-drop to detached view,cocoa: menus completely gray after drag-and-drop to detached view
+minor,normal,Cancelling 'Scan for updates' causes NPE on subsequent scans,cancelling 'scan for updates' causes npe on subsequent scans
+minor,normal,Ant UI tests should not force focus of test workbench when breakpoint is hit,ant ui tests should not force focus of test workbench when breakpoint is hit
+minor,normal,NPE in Shell.WM_ENTERIDLE,npe in shell.wm_enteridle
+minor,normal,"TVT35:TCT310: JPN: Mnemonic ""T"" conflicts for ""Add Task"" and ""Properties""","tvt35:tct310: jpn: mnemonic ""t"" conflicts for ""add task"" and ""properties"""
+major,normal,Command is not invoked when focus changes.,command is not invoked when focus changes.
+major,normal,File Search doesn't work in 3.5.0,file search doesn't work in 3.5.0
+minor,normal,"[Trim] NPE in IWorkbenchPage.setPartState(IWorkbenchPartReference, IWorkbenchPage.STATE_RESTORED);","[trim] npe in iworkbenchpage.setpartstate(iworkbenchpartreference, iworkbenchpage.state_restored);"
+major,normal,"[relengtool] ""Fix copyrights"" doesnt detect existing Copyright in Windows .bat files","[relengtool] ""fix copyrights"" doesnt detect existing copyright in windows .bat files"
+minor,normal,"[Change Sets] Enablement of the ""Add to > No Set"" action","[change sets] enablement of the ""add to > no set"" action"
+major,normal,Menu images (PNG) does not support semi-alpha-transparency on Windows Vista/7,menu images (png) does not support semi-alpha-transparency on windows vista/7
+minor,normal,TasksView: Scope settings selects two (!) radio buttons,tasksview: scope settings selects two (!) radio buttons
+major,normal,[Sync View] Multiple nodes for a compilation unit in model sync,[sync view] multiple nodes for a compilation unit in model sync
+major,normal,The 'variables view' will sometimes show 'null' values for variables that do have a value,the 'variables view' will sometimes show 'null' values for variables that do have a value
+major,normal,Plugin.isDebugging does not deliver true after Plugin.setDebugging has been called.,plugin.isdebugging does not deliver true after plugin.setdebugging has been called.
+minor,normal,[Webapp] In RTL mode left and right arrow keys in TOC function incorrectly,[webapp] in rtl mode left and right arrow keys in toc function incorrectly
+major,normal,"Included Plugin org.eclipse.swt.examples.controls 3.1.100.v3557,  org.eclipse.swt.examples.layouts 3.1.100.v3557","included plugin org.eclipse.swt.examples.controls 3.1.100.v3557, org.eclipse.swt.examples.layouts 3.1.100.v3557"
+major,normal,Problems view does not update on selection change,problems view does not update on selection change
+major,normal,[Intro] label attribute of tag link doesn't substitute variables like $varName$,[intro] label attribute of tag link doesn't substitute variables like $varname$
+minor,normal,Line:Column information missing for errors logged due SAX parse exception when reading TOC,line:column information missing for errors logged due sax parse exception when reading toc
+major,normal,Unexpected 'Save Resource' dialog appears when copying changes from right to left,unexpected 'save resource' dialog appears when copying changes from right to left
+minor,normal,[Breakpoints] Breakpoint groups are not automatically expanded the first time the BP view is opened.,[breakpoints] breakpoint groups are not automatically expanded the first time the bp view is opened.
+major,normal,CCE on shutdown,cce on shutdown
+major,normal,The,the
+major,normal,[Backport] [Sync View] Error message during update operation after synchronization,[backport] [sync view] error message during update operation after synchronization
+major,normal,[Backport] [Sync View] Error message during update operation after synchronization,[backport] [sync view] error message during update operation after synchronization
+major,normal,"""CoreException: Must specify a URI scheme:..."" from LinkedResourceDecorator","""coreexception: must specify a uri scheme:..."" from linkedresourcedecorator"
+major,normal,"Ctrl+C, Ctrl+X, Ctrl+V (Cut, Copy, Paste) shortcuts don't work over SWT_AWT Bridge","ctrl+c, ctrl+x, ctrl+v (cut, copy, paste) shortcuts don't work over swt_awt bridge"
+minor,normal,FilteredResourcesSelectionDialog's constructor doesn't specify what to put in the 'typesMask' parameter,filteredresourcesselectiondialog's constructor doesn't specify what to put in the 'typesmask' parameter
+major,normal,Launch history no longer works properly,launch history no longer works properly
+major,normal,[CommonNavigator] NPE in WorkingSetsContentProvider,[commonnavigator] npe in workingsetscontentprovider
+major,normal,libunix interface broken for readlink(),libunix interface broken for readlink()
+minor,normal,"[Actions] Cannot assign key binding to ""Revet to Base"" action","[actions] cannot assign key binding to ""revet to base"" action"
+major,normal,[breadcrumb] BreadcrumbItems not disposed when editor closed,[breadcrumb] breadcrumbitems not disposed when editor closed
+major,normal,Launch config dialog wrongly asks to save unsaved changes,launch config dialog wrongly asks to save unsaved changes
+minor,normal,Author display inconsistencies in compare editor,author display inconsistencies in compare editor
+major,normal,views automatically opened based on debug context are hidden/closed on perspective switch,views automatically opened based on debug context are hidden/closed on perspective switch
+major,normal,"[cocoa, gef] Guide markers not fully visible on Cocoa","[cocoa, gef] guide markers not fully visible on cocoa"
+major,normal,[Contributions] Service initialization wrong! Sources must be initialized before Handlers,[contributions] service initialization wrong! sources must be initialized before handlers
+minor,normal,[Help][Webapp] Break on error in Firebug - tocView is undefined,[help][webapp] break on error in firebug - tocview is undefined
+major,normal,Stackoverflow in BindingSystem,stackoverflow in bindingsystem
+minor,normal,Failed to create Citrix Client v12,failed to create citrix client v12
+minor,normal,EditorsView's EditorsContentProvider can be replaced by ArrayContentProvider,editorsview's editorscontentprovider can be replaced by arraycontentprovider
+major,normal,ErrorViewPart must implement setFocus() method,errorviewpart must implement setfocus() method
+major,normal,[backport] performance regression caused by fix in 298835,[backport] performance regression caused by fix in 298835
+major,normal,"CVS Commit dialog commits comment ""<Click here to enter a commit comment>""","cvs commit dialog commits comment ""<click here to enter a commit comment>"""
+major,normal,[Webapp][Security] UrlUtil.HtmlEncode() should encode more characters,[webapp][security] urlutil.htmlencode() should encode more characters
+minor,normal,Startup and shutdown preference page: Restore defaults does not work as expected,startup and shutdown preference page: restore defaults does not work as expected
+major,normal,Macro names are not expanded causing Windows Add/Remove programs to fail.,macro names are not expanded causing windows add/remove programs to fail.
+major,normal,Autocomplete doesn't work on 1.8 branch,autocomplete doesn't work on 1.8 branch
+major,normal,IMAP displaying ghost folders on startup,imap displaying ghost folders on startup
+major,normal,Images are not displayed in the message body,images are not displayed in the message body
+major,normal,does no longer offer to open application/octet-stream attachments,does no longer offer to open application/octet-stream attachments
+minor,normal,Implement less-hacky technique for F6-tabbing,implement less-hacky technique for f6-tabbing
+major,normal,Message filters do not run automatically,message filters do not run automatically
+major,normal,"After T-bird opens, it build inbox profile and displays after a delay all old and new messages. However, after that, if you hit ""Get Mail"" icon - NOTHING HAPPENS. So, you may have T-bird open for a long time with many messages coming in","after t-bird opens, it build inbox profile and displays after a delay all old and new messages. however, after that, if you hit ""get mail"" icon - nothing happens. so, you may have t-bird open for a long time with many messages coming in"
+minor,normal,Horizontal scroll in folder list appears and disappears the opposite of when it should,horizontal scroll in folder list appears and disappears the opposite of when it should
+minor,normal,;; :(,;; :(
+major,normal,Error 5.5.4 on sending to MS Exchange server,error 5.5.4 on sending to ms exchange server
+major,normal,IMAP cache broken if the message download is not finished due to user interaction,imap cache broken if the message download is not finished due to user interaction
+major,normal,Global inbox is missing after creating a first account which uses global inbox - No mail receiving possible then,global inbox is missing after creating a first account which uses global inbox - no mail receiving possible then
+major,normal,Make the account wizard extensible,make the account wizard extensible
+minor,normal,SelectFolder in msgMail3PaneWindow.js fails to select a folder,selectfolder in msgmail3panewindow.js fails to select a folder
+minor,normal,opening eml file generates markHasAttachments exception,opening eml file generates markhasattachments exception
+minor,normal,Password manager list box does not resize vertically with dialog,password manager list box does not resize vertically with dialog
+major,normal,Scrolling in folder pane is unbearably slow and jumpy if pop3 accounts are visible,scrolling in folder pane is unbearably slow and jumpy if pop3 accounts are visible
+minor,normal,Remove searchplugins occurrences from mail/locales/Makefile.in,remove searchplugins occurrences from mail/locales/makefile.in
+major,normal,Add '--enable-logrefcnt' to unit test build .mozconfig,add '--enable-logrefcnt' to unit test build .mozconfig
+minor,normal,Folders indicate new messages when no new messages present; message count incorrect as well,folders indicate new messages when no new messages present; message count incorrect as well
+minor,normal,"""Always keep starred messages"" disappears from all accounts after visiting deferred POP Disk Space settings","""always keep starred messages"" disappears from all accounts after visiting deferred pop disk space settings"
+major,normal,IMAP-foldernames with specialchars appear wrong,imap-foldernames with specialchars appear wrong
+major,normal,Pressing Enter on a message no longer sets focus to the message body,pressing enter on a message no longer sets focus to the message body
+minor,normal,"marking as ""not junk"" doesn't reload to show unsanitized view","marking as ""not junk"" doesn't reload to show unsanitized view"
+major,normal,Some folders do not appear in Smart folder view,some folders do not appear in smart folder view
+major,normal,cannot post news messages (for one account only),cannot post news messages (for one account only)
+minor,normal,Compact sometimes doesn't work for expunge,compact sometimes doesn't work for expunge
+major,normal,Workaround for bug 525225 / bug 492645,workaround for bug 525225 / bug 492645
+minor,normal,"Clicking on new mail alert selects subfolder of smart inbox, expands parent account in tree","clicking on new mail alert selects subfolder of smart inbox, expands parent account in tree"
+minor,normal,can't delete the archives folder using context menu,can't delete the archives folder using context menu
+major,normal,Imposssible to open a .txt attachment with an external editor.,imposssible to open a .txt attachment with an external editor.
+major,normal,When LDAP is set trough pref.js file it is not shown in the graphical interface,when ldap is set trough pref.js file it is not shown in the graphical interface
+major,normal,Imbedded JPG won't open and associated text not displayed.,imbedded jpg won't open and associated text not displayed.
+major,normal,[autoconfig] emailAddress param not sent to autoconfig server,[autoconfig] emailaddress param not sent to autoconfig server
+major,normal,[autoconfig] username for outgoing server (SMTP) is not set properly if it is different from the one for incoming server (POP/IMAP),[autoconfig] username for outgoing server (smtp) is not set properly if it is different from the one for incoming server (pop/imap)
+major,normal,Profile Update should honor existing offline folder settings,profile update should honor existing offline folder settings
+major,normal,Use <menupopup> instead of <popup>,use <menupopup> instead of <popup>
+minor,normal,Remove 4MB limit for memory-cache and base it on physical memory size instead,remove 4mb limit for memory-cache and base it on physical memory size instead
+minor,normal,Message > Mark menu shouldn't be disabled when no messages are selected,message > mark menu shouldn't be disabled when no messages are selected
+minor,normal,"New attachment pane, make less readable files name in some circumstances when message is open in new window","new attachment pane, make less readable files name in some circumstances when message is open in new window"
+major,normal,Embedded S/MIME messages are not decrypted,embedded s/mime messages are not decrypted
+minor,normal,Attachment bar actions should be disabled if only a text/x-moz-deleted attachment is present,attachment bar actions should be disabled if only a text/x-moz-deleted attachment is present
+minor,normal,Address Book opens empty,address book opens empty
+major,normal,Plaintext part not sent for multipart alternatve sen option,plaintext part not sent for multipart alternatve sen option
+major,normal,RSS attachments can't be downloaded,rss attachments can't be downloaded
+major,normal,Advanced dialog for POP3 account showing the IMAP dialog,advanced dialog for pop3 account showing the imap dialog
+major,normal,Make Account Provisioner XML handler only request the XML once.,make account provisioner xml handler only request the xml once.
+minor,normal,"Irritating popup message ""Connection ... timed out"" repeats approx every 2-3 minutes","irritating popup message ""connection ... timed out"" repeats approx every 2-3 minutes"
+major,normal,Replying to attached emails doesn't show the original message,replying to attached emails doesn't show the original message
+major,normal,No indication of focus on selected tagged messages,no indication of focus on selected tagged messages
+minor,normal,Fix code causing |Warning: function xyz does not always return a value|,fix code causing |warning: function xyz does not always return a value|
+minor,normal,JS error when the contact of an ongoing conversation signs off,js error when the contact of an ongoing conversation signs off
+major,normal,Earlybird doesn't remember columns change in the message list after restart,earlybird doesn't remember columns change in the message list after restart
+minor,normal,"""Error: 0"" reported when opening preference dialog (leftover debug statement?)","""error: 0"" reported when opening preference dialog (leftover debug statement?)"
+major,normal,Message contents don't change to plain text on Options > Format > Plain Text Only,message contents don't change to plain text on options > format > plain text only
+minor,normal,opening attached .eml file triggers TypeError: msgHdr.folder is null,opening attached .eml file triggers typeerror: msghdr.folder is null
