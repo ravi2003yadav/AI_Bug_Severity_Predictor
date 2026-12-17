@@ -167,35 +167,25 @@ class. The model performs substantially better on `normal` and
 `critical` than on several less frequent classes. Accuracy alone
 therefore does not describe performance across all severity categories.
 
-## Streamlit application
+## Official Streamlit application
 
-The repository contains the original application and an upgraded
-application candidate:
+The official application entry point is:
 
--   `app/app.py` --- original Streamlit application.
--   `app/app_upgraded.py` --- earlier upgraded version.
--   `app/app_upgraded_fixed.py` --- updated candidate with the
-    confusion-matrix display fix and hidden dataframe index for the
-    C-value comparison table.
--   `app/app_backup.py` and `app/app_upgraded_backup.py` --- local
-    backups; these are not required to run the application.
+- `app/app_upgraded_fixed.py` --- primary application, including the
+  Dashboard, Bug Severity Predictor, Windows Diagnostics, Model Analytics,
+  and About & Limitations sections.
+- `app/app.py` --- original application (legacy).
+- `app/app_upgraded.py` --- earlier upgraded version (legacy).
+- `app/app_backup.py` and `app/app_upgraded_backup.py` --- backup copies;
+  not required to run the application.
 
-The upgraded candidate has been launched and visually checked locally.
-To run it:
+The official application has been launched and visually checked locally.
 
-``` powershell
+To install dependencies and run it from the project root:
+
+```powershell
 python -m pip install -r requirements.txt
 python -m streamlit run app/app_upgraded_fixed.py --server.port 8503
-```
-
-Then open `http://localhost:8503` in a browser.
-
-The interface includes Dashboard, Bug Severity Predictor, Windows
-Diagnostics, Model Analytics, and About & Limitations sections. The
-prediction interface displays the predicted class and feature
-contributions. These contributions explain differences in model decision
-scores; they are not probabilities or proof of causation.
-
 ## Experimental Windows diagnostic assistant
 
 Supporting modules include:
@@ -302,7 +292,7 @@ python -m venv venv
 python -m pip install -r requirements.txt
 ```
 
-### 4. Run the upgraded application candidate
+### 4. Run the official application
 
 ``` powershell
 python -m streamlit run app/app_upgraded_fixed.py --server.port 8503
